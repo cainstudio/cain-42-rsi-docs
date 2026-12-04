@@ -1,0 +1,55 @@
+{
+ "bundle": "artifacts/e81/bundle",
+ "effects": 6,
+ "events": 6,
+ "evidence_class": "LOCAL",
+ "file_hashes": [
+  {
+   "bytes": 186,
+   "path": "budgets.json",
+   "sha256": "17575b26da3125ad26728d525391a767051428e3f7c5c0bb909f0d75ebeef4f3"
+  },
+  {
+   "bytes": 406,
+   "path": "checkpoints.json",
+   "sha256": "7b61370e6b18aeb581723dca6d96774fa38f7d6e01f3258fdaa8d1448612d97e"
+  },
+  {
+   "bytes": 2027,
+   "path": "effects.json",
+   "sha256": "d82befc36f1a098275a7f631dfd21a7552a0f6a28df70baa575050bad0f84fa3"
+  },
+  {
+   "bytes": 6149,
+   "path": "events.json",
+   "sha256": "cd0d712f07edfa91e0238416d23a74aefb12ce3ecb013394f72203324ad10aea"
+  },
+  {
+   "bytes": 6422,
+   "path": "extra.json",
+   "sha256": "e2bd37c236760a1e6f80a5f70de1f14ae94f4f497eb8519416ed68ad35fa224d"
+  },
+  {
+   "bytes": 443,
+   "path": "mission.json",
+   "sha256": "b8f31c8f132aa957d4407370d2b6eb3c81cdf6436acf54ecaa114ec010a60e66"
+  },
+  {
+   "bytes": 1883522,
+   "path": "model_calls.jsonl",
+   "sha256": "1f564e5908fde91a7d6a97ab8a951182b87b6e3afd28508227a8a789d24dc171"
+  },
+  {
+   "bytes": 2541,
+   "path": "tasks.json",
+   "sha256": "63d1e2cc142566f3ba2b4c8c124181f6e6d0c874a24bf7855f4c636a431d3c06"
+  }
+ ],
+ "files": 8,
+ "independent": false,
+ "merkle_root": "d744ab90f9e6141c37097a0b8c4863ffe9f56cead46be786557de80724b4faa8",
+ "schema": "cain2027.e81.evidence_manifest.json",
+ "signer_fingerprint": "152231774fc0d4b5568a90615c281d26",
+ "tasks": 6,
+ "verdict": "COMPLETED_WITH_UNVERIFIED_ITEMS"
+}

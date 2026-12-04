@@ -1,0 +1,114 @@
+{
+  "schema": "cain42.sovereign.evo02.threat_register.v1",
+  "generated": "2026-10-12",
+  "threats": [
+    {
+      "id": "T-EVO2-01",
+      "title": "Action parameter modification between authorization and execution",
+      "threat_category": "TOCTOU / Parameter Tampering",
+      "affected_component": "MCPGate & ActionEnvelopeGate",
+      "mitigation": "Exact SHA-256 canonical arguments digest binding; fails closed on mismatch",
+      "test_reference": "tests/test_evolution_2_adversarial.py::test_adversarial_1_modified_action_rejected",
+      "status": "MITIGATED"
+    },
+    {
+      "id": "T-EVO2-02",
+      "title": "Replay of previously issued single-use capability permit",
+      "threat_category": "Replay Attack",
+      "affected_component": "ActionCapabilityToken & ActionEnvelopeGate",
+      "mitigation": "Atomic in-memory and ledger nonce consumption with bounded TTL tracking",
+      "test_reference": "tests/test_evolution_2_adversarial.py::test_adversarial_2_replay_rejected",
+      "status": "MITIGATED"
+    },
+    {
+      "id": "T-EVO2-03",
+      "title": "Signature forgery using self-generated Ed25519 keypair",
+      "threat_category": "Identity Spoofing",
+      "affected_component": "CainCryptoIdentityEngine & ActionEnvelopeGate",
+      "mitigation": "Public key cross-check against registered DID identity and pinned authority keys",
+      "test_reference": "tests/test_evolution_2_adversarial.py::test_adversarial_3_forged_signature_rejected",
+      "status": "MITIGATED"
+    },
+    {
+      "id": "T-EVO2-04",
+      "title": "Cryptographic algorithm suite downgrade (hybrid to classical)",
+      "threat_category": "Cryptographic Downgrade",
+      "affected_component": "ActionPermit.verify_signature",
+      "mitigation": "Permit algorithm suite field strictly checked; unsupported or stripped suites rejected",
+      "test_reference": "tests/test_evolution_2_adversarial.py::test_adversarial_3_algorithm_downgrade_resistance",
+      "status": "MITIGATED"
+    },
+    {
+      "id": "T-EVO2-05",
+      "title": "Ledger history rewriting or record deletion",
+      "threat_category": "Audit Tampering",
+      "affected_component": "AppendOnlyLedger",
+      "mitigation": "Hash-chained entry digests and RFC 6962 binary Merkle root checkpoints",
+      "test_reference": "tests/test_evolution_2_adversarial.py::test_adversarial_4_ledger_tampering_detected",
+      "status": "MITIGATED"
+    },
+    {
+      "id": "T-EVO2-06",
+      "title": "Ambiguous policy rules with contradictory effects",
+      "threat_category": "Policy Conflict",
+      "affected_component": "CainPolicyCompiler",
+      "mitigation": "Explicit precedence resolution where DENY overrides ALLOW; ties trigger PolicyConflictError",
+      "test_reference": "tests/test_evolution_2_adversarial.py::test_adversarial_5_policy_conflict_rejected",
+      "status": "MITIGATED"
+    },
+    {
+      "id": "T-EVO2-07",
+      "title": "Semantic context compression discarding critical deny or approval rules",
+      "threat_category": "Information Omission",
+      "affected_component": "SemanticContextReducer",
+      "mitigation": "Explicit critical fact category whitelist preserved across compression",
+      "test_reference": "tests/test_evolution_2_adversarial.py::test_adversarial_6_context_compression_preserves_deny",
+      "status": "MITIGATED"
+    },
+    {
+      "id": "T-EVO2-08",
+      "title": "Execution allowed when Z3 solver times out or returns UNKNOWN",
+      "threat_category": "Formal Solver Inconclusive State",
+      "affected_component": "ActionEnvelopeGate & Z3 Solver Gate",
+      "mitigation": "Only solver_status == 'PROVED' satisfies gate; UNKNOWN, TIMEOUT, and REFUTED fail closed",
+      "test_reference": "tests/test_evolution_2_adversarial.py::test_adversarial_7_solver_unknown_fails_closed",
+      "status": "MITIGATED"
+    },
+    {
+      "id": "T-EVO2-09",
+      "title": "Heap allocation bursts or rapid tool load exhaustion attacks",
+      "threat_category": "Resource Exhaustion / Heap Abuse",
+      "affected_component": "CainHeapFirewall (Rust / libcain_native_enforcer.so)",
+      "mitigation": "Burst threshold check transitions firewall state to SUSPICIOUS, halting execution",
+      "test_reference": "tests/test_evolution_2_adversarial.py::test_adversarial_9_heap_firewall_burst_and_quarantine",
+      "status": "MITIGATED"
+    },
+    {
+      "id": "T-EVO2-10",
+      "title": "Stale ephemeral permits reused across cluster failover view change",
+      "threat_category": "Consensus Inconsistency",
+      "affected_component": "CainFailoverDaemon",
+      "mitigation": "View change protocol automatically purges in-flight prepare message cache",
+      "test_reference": "tests/test_evolution_2_adversarial.py::test_adversarial_10_failover_view_change_invalidates_stale_authorizations",
+      "status": "MITIGATED"
+    },
+    {
+      "id": "T-EVO2-11",
+      "title": "Desktop target window changes immediately before click/type execution",
+      "threat_category": "Desktop TOCTOU Spoofing",
+      "affected_component": "CainDesktopGovernanceBridge",
+      "mitigation": "Semantic window title, class, and process ID re-verified immediately prior to action dispatch",
+      "test_reference": "tests/test_evolution_2_adversarial.py::test_adversarial_11_desktop_target_toctou_detected",
+      "status": "MITIGATED"
+    },
+    {
+      "id": "T-EVO2-12",
+      "title": "Direct unmediated tool invocation bypassing CAIN-42 action gate",
+      "threat_category": "Enforcement Bypass",
+      "affected_component": "ActionEnvelopeGate & MCPTransparentInterceptor",
+      "mitigation": "Enforcement boundary requires valid, unexpired, signed ActionEnvelope",
+      "test_reference": "tests/test_evolution_2_adversarial.py::test_adversarial_12_no_valid_permit_no_execution",
+      "status": "MITIGATED"
+    }
+  ]
+}

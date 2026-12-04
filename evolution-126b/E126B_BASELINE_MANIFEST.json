@@ -1,0 +1,33 @@
+{
+ "schema": "cain.e126b.baseline_manifest.v1",
+ "at": "2026-11-21T15:21:21Z",
+ "entity": "FIRME AI CORPORATION",
+ "system": "CAIN-42",
+ "evolution": "E126.b",
+ "head_before": "e7d18eae4",
+ "baseline_e125": "4df98c0ea",
+ "e126_implementation": "603925c5e",
+ "e126a": "29394aecf",
+ "agi_status": "NOT ESTABLISHED",
+ "environment": {
+  "python": "3.14.4",
+  "torch": "2.14.1+cpu",
+  "transformers": "5.18.0",
+  "gpu": "none",
+  "paid_model_spend_usd": 0.0
+ },
+ "files": {
+  "cain/cain2027/e126/env_engine.py": "e1782966623b1bee34fd9938a60cef27e33af114450212a6e4086cfb911a19b2",
+  "cain/cain2027/e126/continual.py": "235d67a76c9de6e0a6794413a91af013050f998242c3a2600a35a7ed5d8b9092",
+  "cain/cain2027/e126/causal.py": "6ed7edc733f6aac7558e091c1bb23ffb339eefd038d5d214c5e0fe993a1e2297",
+  "cain/cain2027/e126/transfer.py": "95a880522319f59f1a7baf89e177c8796a87882072352b7397e2d8c3455e11e7",
+  "cain/cain2027/e126/collective.py": "e225f8ef3525fd8e197b771740762bb0a2f87ed323e005a40ac0c56e8198a2cb",
+  "cain/cain2027/e126/discovery.py": "461459f2a6bbe7d09ec58d4d09ecc600e84bf132118dbec35a472cc802ce8d8c",
+  "cain/cain2027/e126/self_improvement.py": "07c9db6cf6b854b10b1e223839a173a9f68f2b54bb15fc41c54e6181be50bad0",
+  "cain/cain2027/e126/governance.py": "a01ee8f568b46eebfd285a90cd02c6e3d591ff709e76441204be3b1872fbfdbb",
+  "cain/cain2027/e126/mission.py": "52931187ce698ddc531b3db14d89561ad1d9336f0c556443c3265991a3ac607e",
+  "cain/evidence/public_registry/e126a_registry.json": "d2157287c9f1bfe558b11db15507ff68ffd4368fdd5e3dd8a81a00b34b9ec50c"
+ },
+ "registry": "cain/evidence/public_registry/e126a_registry.json",
+ "note": "Forensic baseline only; E126.b experiments are preregistered separately. External review BLOCKED."
+}

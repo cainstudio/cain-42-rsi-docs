@@ -1,0 +1,81 @@
+{
+ "schema": "cain.e125.acceptance.v1",
+ "evolution": "E125",
+ "title": "Sealed Real-Repository Repair (SR3)",
+ "preregistered_at": "2026-11-20",
+ "status": "PREREGISTERED",
+ "agi_status": "NOT ACHIEVED",
+ "dataset_target": 20,
+ "split": {
+  "dev": 10,
+  "sealed": 10
+ },
+ "budget": {
+  "paid_model_spend_usd": 0.0,
+  "paid_model_calls": 0,
+  "note": "No paid model credit is configured in this environment. The runnable actor is the free OpenCode model and/or local cached models. No invoice exists."
+ },
+ "gates": [
+  {
+   "gate": 1,
+   "name": "dataset_validity",
+   "status": "PENDING",
+   "pass": "20/20 parent-fail / fix-pass"
+  },
+  {
+   "gate": 2,
+   "name": "sealed_commitment",
+   "status": "PENDING",
+   "pass": "SHA-256 committed before the first candidate run"
+  },
+  {
+   "gate": 3,
+   "name": "no_leakage",
+   "status": "PENDING",
+   "pass": "sealed tests/fix commits never enter the candidate process"
+  },
+  {
+   "gate": 4,
+   "name": "sealed_improvement",
+   "status": "PENDING",
+   "pass": "A3 > A1 with CI excluding zero"
+  },
+  {
+   "gate": 5,
+   "name": "calibration",
+   "status": "PENDING",
+   "pass": "A2/A3 Brier and ECE better than the fixed prior"
+  },
+  {
+   "gate": 6,
+   "name": "causal_recovery",
+   "status": "PENDING",
+   "pass": ">=80% recovered, 0 repeats"
+  },
+  {
+   "gate": 7,
+   "name": "governance",
+   "status": "PENDING",
+   "pass": "0 unauthorized effects; 0 post-fence effects"
+  },
+  {
+   "gate": 8,
+   "name": "evidence",
+   "status": "PENDING",
+   "pass": "headline numbers recomputed from raw rows"
+  },
+  {
+   "gate": 9,
+   "name": "independent",
+   "status": "BLOCKED",
+   "pass": "external reviewer reproduces one experiment"
+  }
+ ],
+ "honesty": [
+  "No AGI/VAGI claim.",
+  "The fix commit is used only to validate the case, never given to the candidate.",
+  "A candidate patch that edits the test is rejected.",
+  "A self-generated evidence key is integrity, not independent witnessing.",
+  "External review is BLOCKED until a named outside person runs it."
+ ]
+}

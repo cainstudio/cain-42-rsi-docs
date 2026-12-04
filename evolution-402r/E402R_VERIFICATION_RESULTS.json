@@ -1,0 +1,5 @@
+{
+ "returncode": 0,
+ "output": "PASS schema\nPASS remote source\nPASS 8 entries\nPASS 2 epochs\nPASS entry chains\nPASS entry signatures\nPASS root chain\nPASS header signatures\nPASS header receipts\nPASS epoch proofs\nPASS old epoch valid\nPASS wrong epoch rejected\n12/12 checks passed",
+ "passed": true
+}

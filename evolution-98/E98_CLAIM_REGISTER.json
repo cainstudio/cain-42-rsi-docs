@@ -1,0 +1,42 @@
+{
+ "schema": "cain.e98.claim_register.v1",
+ "generated": "2026-11-18",
+ "claims": [
+  {
+   "id": "E98-C01",
+   "claim": "A trained residual neural ensemble models the environment's one-step dynamics.",
+   "status": "DEMONSTRATED_INTERNAL",
+   "evidence": "MAE 0.017954, ECE 0.022124"
+  },
+  {
+   "id": "E98-C02",
+   "claim": "A model-based planner improves sealed closed-loop success over random.",
+   "status": "DEMONSTRATED_INTERNAL",
+   "evidence": "35/50 vs 4/50"
+  },
+  {
+   "id": "E98-C03",
+   "claim": "A skill is synthesized from successful trajectories and works on held-out tasks.",
+   "status": "NEGATIVE_RESULT",
+   "evidence": "7/24"
+  },
+  {
+   "id": "E98-C04",
+   "claim": "Natural first-failure localization is reliable.",
+   "status": "NEGATIVE_RESULT",
+   "evidence": "F1 0.0"
+  },
+  {
+   "id": "E98-C05",
+   "claim": "Real OS workers execute without duplicate effects.",
+   "status": "DEMONSTRATED_INTERNAL",
+   "evidence": "10 workers, 0 duplicates"
+  },
+  {
+   "id": "E98-C06",
+   "claim": "CAIN-42 has general VAGI intelligence.",
+   "status": "NOT_DEMONSTRATED",
+   "evidence": "one learned-control result; weak skill/failure; no external review"
+  }
+ ]
+}

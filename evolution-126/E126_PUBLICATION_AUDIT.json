@@ -1,0 +1,36 @@
+{
+ "schema": "cain.e126.publication_audit.v1",
+ "at": "2026-11-21T14:23:49Z",
+ "canonical_manifest": "artifacts/e126/public/evidence_manifest.json",
+ "surfaces": [
+  {
+   "path": "platform-gateway/frontend/index.html",
+   "sha256": "dc0a09f07533122e833afbc286255ff2bdd41629dd0bb34b8805b859c70df59d",
+   "e126_marker": true,
+   "status": "LOCAL_UPDATED"
+  },
+  {
+   "path": "platform-gateway/frontend/mcpgate_home.html",
+   "sha256": "17e07e480eccbb319954730a02109e1b672b386edc9714531df374f6a56b6733",
+   "e126_marker": true,
+   "status": "LOCAL_UPDATED"
+  },
+  {
+   "path": "clawx-site/index.html",
+   "sha256": "6f2bf5d75adc79eb7b1f6dc4e4b53ee17e6610de4e19129947467bc853c865f7",
+   "e126_marker": true,
+   "status": "LOCAL_UPDATED"
+  }
+ ],
+ "bundle": "clawx-site/evidence/e126-emergent-intelligence-2026-11-21/",
+ "mirrors": [
+  "platform-gateway/frontend/proof/bundle/e126-emergent-intelligence-2026-11-21/",
+  "cainstudio-homepage/evidence/e126-emergent-intelligence-2026-11-21/",
+  "docs/evolution-126/bundle/"
+ ],
+ "hugging_face": "NOT_DEPLOYED",
+ "mcpgate_live": "NOT_DEPLOYED",
+ "live_fetch_verification": "PARTIAL: local files only; no live deployment performed",
+ "contradiction_check": "all numbers are read from artifacts/e126/public/evidence_manifest.json; E125/E124 panels remain historical",
+ "agi_status": "NOT ESTABLISHED"
+}

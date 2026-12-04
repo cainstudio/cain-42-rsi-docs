@@ -1,0 +1,28 @@
+{
+ "by_candidate": {
+  "E95-H0-atom": {
+   "dev_evaluations": 90,
+   "dev_seconds": 0.21
+  },
+  "E95-H1-compose": {
+   "dev_evaluations": 46530,
+   "dev_seconds": 69.83
+  },
+  "E95-H2-nested": {
+   "dev_evaluations": 73242,
+   "dev_seconds": 107.53
+  },
+  "E95-H3-guarded": {
+   "dev_evaluations": 46530,
+   "dev_seconds": 72.57
+  },
+  "E95-H4-adaptive": {
+   "dev_evaluations": 27954,
+   "dev_seconds": 43.81
+  }
+ },
+ "duration_s": 763.1,
+ "evaluations": 426792,
+ "note": "Local CPU only; no paid model calls in E95. The VAGI baseline spend is separate ($0.629442).",
+ "schema": "cain.e95.resources.v1"
+}

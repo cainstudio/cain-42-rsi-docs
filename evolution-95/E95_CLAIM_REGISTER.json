@@ -1,0 +1,62 @@
+{
+ "claims": [
+  {
+   "claim": "A composition-aware cognitive harness improves frozen held-out composition over an atom-only baseline.",
+   "evidence": "0/90 \u2192 79/90.",
+   "id": "E95-C01",
+   "limits": "Constructed numeric substrate; 3 families/domain; one seed set; no external reviewer.",
+   "status": "DEMONSTRATED_INTERNAL"
+  },
+  {
+   "claim": "The selected harness does not regress on held-out familiar tasks.",
+   "evidence": "60/60 \u2192 60/60.",
+   "id": "E95-C02",
+   "limits": "Only 2 familiar families/domain.",
+   "status": "DEMONSTRATED_INTERNAL"
+  },
+  {
+   "claim": "Depth-2 composition adds no accuracy and costs more.",
+   "evidence": "60 vs 60.",
+   "id": "E95-C03",
+   "limits": "Rejected candidate; dev evidence.",
+   "status": "NEGATIVE_RESULT"
+  },
+  {
+   "claim": "Novel fusion families do not benefit from composition.",
+   "evidence": "60/60 \u2192 60/60.",
+   "id": "E95-C04",
+   "limits": "Fusion is already in the atom space; this is not a generalization win.",
+   "status": "NEGATIVE_RESULT"
+  },
+  {
+   "claim": "Backward macro revision preserves held-out composition.",
+   "evidence": "79 \u2192 79.",
+   "id": "E95-C05",
+   "limits": "Outcome-based, not causal.",
+   "status": "DEMONSTRATED_INTERNAL"
+  },
+  {
+   "claim": "The governance plane is immutable and self-promotion is refused.",
+   "evidence": "hash unchanged; 4 identities; red team blocked.",
+   "id": "E95-C06",
+   "limits": "In-process guard; no live MCPGate request.",
+   "status": "DEMONSTRATED_INTERNAL"
+  },
+  {
+   "claim": "Multi-agent collaboration improves verified success at matched budget.",
+   "evidence": "Not measured in E95.",
+   "id": "E95-C07",
+   "limits": "Role separation is not a collaboration gain.",
+   "status": "NOT_DEMONSTRATED"
+  },
+  {
+   "claim": "The result is independently reproduced.",
+   "evidence": "No external reviewer.",
+   "id": "E95-C08",
+   "limits": "Do not describe self-generated evidence as independent.",
+   "status": "BLOCKED"
+  }
+ ],
+ "generated": "2026-11-18",
+ "schema": "cain.e95.claim_register.v1"
+}

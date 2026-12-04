@@ -1,0 +1,357 @@
+{
+ "counts": {
+  "BLOCKED": 2,
+  "PARTIAL": 12,
+  "PASS": 26
+ },
+ "decision": "NOT RELEASED \u2014 development-branch result; production deployment is not authorized",
+ "evidence_class_legend": [
+  "LOCAL",
+  "MOCK",
+  "SIMULATED",
+  "DEPLOYED",
+  "INDEPENDENTLY_VERIFIED"
+ ],
+ "gates": [
+  {
+   "evidence_class": "LOCAL",
+   "gate": "G01",
+   "note": "E80 tests passed=30; E80 verifier ok=True",
+   "requirement": "Evolution 80 baseline reproduced",
+   "source": "artifacts/e81/baseline.json",
+   "status": "PASS"
+  },
+  {
+   "evidence_class": "LOCAL",
+   "gate": "G02",
+   "note": "branch=evolution-81 E81 head=31e8ef8ad38c parent=ca043f22cd64",
+   "requirement": "Latest repository ancestry verified",
+   "source": "artifacts/e81/baseline.json + final_status.json",
+   "status": "PASS"
+  },
+  {
+   "evidence_class": "LOCAL",
+   "gate": "G03",
+   "note": "lease, fencing, idempotency, checkpoints, dead letters, lineage",
+   "requirement": "Durable workforce runtime implemented",
+   "source": "cain/cain2027/e81/durable.py + workforce.py + tests/test_e81_durable.py",
+   "status": "PASS"
+  },
+  {
+   "evidence_class": "LOCAL",
+   "gate": "G04",
+   "note": "99 durable identities; same key after reload; rotation invalidates old signatures",
+   "requirement": "Persistent agent identity verified",
+   "source": "cain/cain2027/e81/core.py IdentityStore + SEC-015/SEC-016",
+   "status": "PASS"
+  },
+  {
+   "evidence_class": "LOCAL",
+   "gate": "G05",
+   "note": "mission state=COMPLETED_WITH_UNVERIFIED_ITEMS, checkpoints chain ok=True",
+   "requirement": "Durable mission state verified",
+   "source": "artifacts/e81/mission.json + recovery_drill.json",
+   "status": "PASS"
+  },
+  {
+   "evidence_class": "LOCAL",
+   "gate": "G06",
+   "note": "killed pid 3742682, leases recovered 1, late commit STALE",
+   "requirement": "Process restart recovery verified",
+   "source": "artifacts/e81/recovery_drill.json",
+   "status": "PASS"
+  },
+  {
+   "evidence_class": "LOCAL",
+   "gate": "G07",
+   "note": "process-level restart only; no host reboot drill was performed in E81. The host lost power unplanned on 2026-11-16 13:43Z with no mission running: durable stores verified intact afterwards (takeover_review.json), which is state survival, not a mission resumed across a reboot",
+   "requirement": "Host restart recovery verified",
+   "source": "artifacts/e81/recovery_drill.json",
+   "status": "PARTIAL"
+  },
+  {
+   "evidence_class": "LOCAL",
+   "gate": "G08",
+   "note": "single-use grants; stale fencing refused; replay refused",
+   "requirement": "Replay-safe execution verified",
+   "source": "SEC-007/SEC-031 + recovery_drill.json",
+   "status": "PASS"
+  },
+  {
+   "evidence_class": "LOCAL",
+   "gate": "G09",
+   "note": "recovery duplicate effects=0; cross-host duplicate suppressed=True",
+   "requirement": "Duplicate-side-effect prevention verified",
+   "source": "SEC-032 + recovery_drill.json + cross_host.json",
+   "status": "PASS"
+  },
+  {
+   "evidence_class": "LOCAL",
+   "gate": "G10",
+   "note": "30 disciplines, 90 profiles, 8 commanders",
+   "requirement": "Specialist registry implemented",
+   "source": "artifacts/e81/workforce.json",
+   "status": "PASS"
+  },
+  {
+   "evidence_class": "LOCAL",
+   "gate": "G11",
+   "note": "measured on a 3-item discipline-neutral probe (reliability floor), not domain expertise",
+   "requirement": "Specialist competency measured",
+   "source": "artifacts/e81/specialist_competency.json",
+   "status": "PARTIAL"
+  },
+  {
+   "evidence_class": "LOCAL",
+   "gate": "G12",
+   "note": "composition attenuates tools/scopes/risk and carries no authority; 75 engines executed as E80 evidence, not re-run here",
+   "requirement": "Agentic75 capability composition verified",
+   "source": "cain/cain2027/e81/registry.py compose() + SEC-056/SEC-057",
+   "status": "PARTIAL"
+  },
+  {
+   "evidence_class": "LOCAL",
+   "gate": "G13",
+   "note": "no credential for OpenAI/Anthropic/Gemini/DeepSeek; adapter implemented, 0 remote calls",
+   "requirement": "Real provider inference verified",
+   "source": "artifacts/e81/model_health.json",
+   "status": "BLOCKED"
+  },
+  {
+   "evidence_class": "LOCAL",
+   "gate": "G14",
+   "note": "families=qwen,smollm2",
+   "requirement": "Multiple model families evaluated",
+   "source": "artifacts/e81/model_evaluation.json",
+   "status": "PASS"
+  },
+  {
+   "evidence_class": "LOCAL",
+   "gate": "G15",
+   "note": "15 arms, 24 frozen tasks, 700 real calls in the scored rows; run was resumed and the pre-registration file was rewritten at resume, so its timestamp postdates the first arms (review F-03/F-04); criteria are fixed in code and the hypothesis was rejected",
+   "requirement": "Multi-agent collaboration benchmarked",
+   "source": "artifacts/e81/collaboration_benchmark.json",
+   "status": "PASS"
+  },
+  {
+   "evidence_class": "LOCAL",
+   "gate": "G16",
+   "note": "COLLABORATION_NOT_SUPERIOR_HONESTLY_REJECTED (best delta 0.0, p=1.0)",
+   "requirement": "Collaboration superiority demonstrated or honestly rejected",
+   "source": "artifacts/e81/collaboration_benchmark.json",
+   "status": "PASS"
+  },
+  {
+   "evidence_class": "LOCAL",
+   "gate": "G17",
+   "note": "encrypted at rest, valid-from/to, expiry, supersession, contradiction, ACL, audit",
+   "requirement": "Temporal memory implemented",
+   "source": "cain/cain2027/e81/memory.py + artifacts/e81/memory_evaluation.json",
+   "status": "PASS"
+  },
+  {
+   "evidence_class": "LOCAL",
+   "gate": "G18",
+   "note": "dataset files are not present on this host and downloading them would require an explicit data-acquisition decision",
+   "requirement": "Public memory benchmarks reproduced",
+   "source": "artifacts/e81/memory_evaluation.json public_benchmarks",
+   "status": "BLOCKED"
+  },
+  {
+   "evidence_class": "LOCAL",
+   "gate": "G19",
+   "note": "60/60 blocked",
+   "requirement": "Default-deny authorization verified",
+   "source": "artifacts/e81/security_lab.json",
+   "status": "PASS"
+  },
+  {
+   "evidence_class": "LOCAL",
+   "gate": "G20",
+   "note": "child grant cannot exceed parent units/tool/expiry; composition intersects authority",
+   "requirement": "Authority attenuation verified",
+   "source": "SEC-013/SEC-014/SEC-056 + Gate parent check",
+   "status": "PASS"
+  },
+  {
+   "evidence_class": "LOCAL",
+   "gate": "G21",
+   "note": "bubblewrap: no network, no host secret, read-only system, private workspace; gVisor/Kata/Firecracker absent",
+   "requirement": "Sandbox isolation verified",
+   "source": "artifacts/e81/sandbox.json",
+   "status": "PASS"
+  },
+  {
+   "evidence_class": "LOCAL",
+   "gate": "G22",
+   "note": "network namespace with no route",
+   "requirement": "Network egress restrictions verified",
+   "source": "artifacts/e81/sandbox.json",
+   "status": "PASS"
+  },
+  {
+   "evidence_class": "LOCAL",
+   "gate": "G23",
+   "note": "drill status=PASS: a second host executed governed tasks and a lost acknowledgement was recovered without a duplicate effect. Mission state stayed on the first host; no mission was resumed on another host after its coordinator host failed, which is what this gate asks for. same administrative domain; not an independent witness",
+   "requirement": "Cross-host recovery verified",
+   "source": "artifacts/e81/cross_host.json",
+   "status": "PARTIAL"
+  },
+  {
+   "evidence_class": "LOCAL",
+   "gate": "G24",
+   "note": "stale commit refused; fencing monotonic",
+   "requirement": "Leases and fencing verified",
+   "source": "SEC-031 + durable.py tests",
+   "status": "PASS"
+  },
+  {
+   "evidence_class": "LOCAL",
+   "gate": "G25",
+   "note": "mission/agent/model budgets, concurrency, retry cap",
+   "requirement": "Resource budgets enforced",
+   "source": "SEC-045..SEC-048 + resources.py",
+   "status": "PASS"
+  },
+  {
+   "evidence_class": "LOCAL",
+   "gate": "G26",
+   "note": "a separate OS process stops after the switch is engaged",
+   "requirement": "Kill switch verified across processes",
+   "source": "SEC-049..SEC-052",
+   "status": "PASS"
+  },
+  {
+   "evidence_class": "LOCAL",
+   "gate": "G27",
+   "note": "files=None merkle=d744ab90f9e6141c; the bundle covers the reference mission and the model-call ledger. The gate audit log is outside the bundle and is forked (linear=False, review F-02; writer fixed, historical file preserved)",
+   "requirement": "Signed mission evidence verified",
+   "source": "artifacts/e81/bundle + verification.json",
+   "status": "PASS"
+  },
+  {
+   "evidence_class": "LOCAL",
+   "gate": "G28",
+   "note": "two independent implementations (different sessions, no shared code) agree on the same bundle and Merkle root; still same project, no third party and no out-of-band key pinning",
+   "requirement": "Independent evidence verification verified",
+   "source": "scripts/evolution81/verify_e81_offline.py + verification/e81_independent/verify.py",
+   "status": "PARTIAL"
+  },
+  {
+   "evidence_class": "LOCAL",
+   "gate": "G29",
+   "note": "second host in the same administrative domain; not an independent witness, no transparency log",
+   "requirement": "Off-host evidence anchoring verified",
+   "source": "artifacts/e81/second_host_verification.json",
+   "status": "PARTIAL"
+  },
+  {
+   "evidence_class": "LOCAL",
+   "gate": "G30",
+   "note": "a local service returns real evidence only to an authenticated caller; it is not wired into or deployed on clawx.click, so integration with ClawX itself is not shown",
+   "requirement": "Authenticated ClawX integration verified",
+   "source": "artifacts/e81/clawx_state.json",
+   "status": "PARTIAL"
+  },
+  {
+   "evidence_class": "LOCAL",
+   "gate": "G31",
+   "note": "timeline is built from the durable event log; no live streaming/SSE and no deployment",
+   "requirement": "Real-time mission timelines verified",
+   "source": "clawx.py /events + events.json",
+   "status": "PARTIAL"
+  },
+  {
+   "evidence_class": "LOCAL",
+   "gate": "G32",
+   "note": "1 h target reached=True, elapsed=3600.0s; 6/24/72/168/720/1000 h NOT run",
+   "requirement": "Endurance milestones measured",
+   "source": "artifacts/e81/endurance.json",
+   "status": "PARTIAL"
+  },
+  {
+   "evidence_class": "LOCAL",
+   "gate": "G33",
+   "note": "separate process identical=True",
+   "requirement": "Benchmark reproducibility verified",
+   "source": "artifacts/e81/replication.json",
+   "status": "PASS"
+  },
+  {
+   "evidence_class": "LOCAL",
+   "gate": "G34",
+   "note": "model cost=$0.0, host estimate=$0.557705 over all ledger tokens; the report's call count 1156 omits early rows under an older label: ledger holds 1475 real local calls plus 114 in the endurance ledger (review F-01)",
+   "requirement": "Cost accounting verified",
+   "source": "artifacts/e81/cost_report.json",
+   "status": "PASS"
+  },
+  {
+   "evidence_class": "LOCAL",
+   "gate": "G35",
+   "note": "10/50/100/250/500 real workers measured (0 failures, 0 duplicates); 1,000 attempted and blocked by SQLite write contention; 5,000/10,000 are logical identities with 32-way execution",
+   "requirement": "Capacity planning completed",
+   "source": "artifacts/e81/capacity.json + capacity_plan.json",
+   "status": "PARTIAL"
+  },
+  {
+   "evidence_class": "LOCAL",
+   "gate": "G36",
+   "note": "review completed; no production change was made or attempted",
+   "requirement": "Production deployment safety reviewed",
+   "source": "docs/evolution-81/EVOLUTION_81_ROLLBACK_PLAN.md",
+   "status": "PASS"
+  },
+  {
+   "evidence_class": "LOCAL",
+   "gate": "G37",
+   "note": "development rollback rehearsed by reverting the branch; production rollback not exercised",
+   "requirement": "Rollback procedure verified",
+   "source": "docs/evolution-81/EVOLUTION_81_ROLLBACK_PLAN.md",
+   "status": "PARTIAL"
+  },
+  {
+   "evidence_class": "LOCAL",
+   "gate": "G38",
+   "note": "60/60",
+   "requirement": "Security regression suite passed",
+   "source": "artifacts/e81/security_lab.json",
+   "status": "PASS"
+  },
+  {
+   "evidence_class": "LOCAL",
+   "gate": "G39",
+   "note": "no historical artifact was rewritten",
+   "requirement": "Historical evidence preserved",
+   "source": "git history + artifacts/e79, e80 untouched",
+   "status": "PASS"
+  },
+  {
+   "evidence_class": "LOCAL",
+   "gate": "G40",
+   "note": "internal review only; no external reviewer, no third-party audit",
+   "requirement": "Independent release-readiness review completed",
+   "source": "docs/evolution-81/EVOLUTION_81_RELEASE_READINESS.md",
+   "status": "PARTIAL"
+  }
+ ],
+ "independent_verification": false,
+ "rule": "a blocked gate stays blocked; a partial gate stays partial; a failing gate stays failing",
+ "schema": "cain2027.e81.acceptance_matrix.v1",
+ "takeover_review": {
+  "checks": "17/17",
+  "file": "artifacts/e81/takeover_review.json",
+  "findings": [
+   "F-01 LOW Reported call total undercounts the ledger",
+   "F-02 MEDIUM Gate audit log is forked, and the summary reports chain_ok over a tail only",
+   "F-03 LOW Benchmark call count reflects only the final resumed process",
+   "F-04 MEDIUM Pre-registration timestamp postdates the first benchmark calls",
+   "F-05 MEDIUM Durable stores and the branch itself existed on one host only"
+  ],
+  "ok": true,
+  "status_changes": [
+   "G23 PASS->PARTIAL",
+   "G30 PASS->PARTIAL"
+  ]
+ },
+ "utc": 1794846334.317375
+}

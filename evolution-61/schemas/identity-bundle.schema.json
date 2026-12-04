@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "properties": {
+    "acting_agent": {
+      "type": "string"
+    },
+    "credential": {
+      "$ref": "credential.schema.json"
+    },
+    "delegation_chain": {
+      "items": {
+        "$ref": "delegation.schema.json"
+      },
+      "type": "array"
+    },
+    "delegation_keys": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "type": "object"
+    },
+    "federation_links": {
+      "items": {
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "identity": {
+      "$ref": "agent-identity.schema.json"
+    },
+    "owner_attestation": {
+      "$ref": "owner-attestation.schema.json"
+    },
+    "registry_head": {
+      "type": "string"
+    },
+    "revocation_evidence": {
+      "type": "object"
+    },
+    "schema": {
+      "const": "cain61.identity.bundle.v1"
+    },
+    "trust_anchors": {
+      "items": {
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "witness": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "schema",
+    "identity",
+    "owner_attestation",
+    "credential",
+    "revocation_evidence"
+  ],
+  "title": "CAIN E61 Identity Bundle",
+  "type": "object"
+}

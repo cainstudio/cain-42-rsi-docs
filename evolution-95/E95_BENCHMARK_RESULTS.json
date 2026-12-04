@@ -1,0 +1,765 @@
+{
+ "development": {
+  "E95-H0-atom": {
+   "composition": {
+    "accepted": 0,
+    "evaluations": 54,
+    "fallbacks": 0,
+    "families": 9,
+    "found": 0,
+    "n": 90,
+    "per_domain": {
+     "cyber": {
+      "accepted": 0,
+      "n": 30
+     },
+     "science": {
+      "accepted": 0,
+      "n": 30
+     },
+     "software": {
+      "accepted": 0,
+      "n": 30
+     }
+    },
+    "rate": 0.0,
+    "seconds": 0.06
+   },
+   "evaluations": 90,
+   "familiar": {
+    "accepted": 60,
+    "evaluations": 36,
+    "fallbacks": 0,
+    "families": 6,
+    "found": 6,
+    "n": 60,
+    "per_domain": {
+     "cyber": {
+      "accepted": 20,
+      "n": 20
+     },
+     "science": {
+      "accepted": 20,
+      "n": 20
+     },
+     "software": {
+      "accepted": 20,
+      "n": 20
+     }
+    },
+    "rate": 1.0,
+    "seconds": 0.15
+   },
+   "seconds": 0.21,
+   "total_accepted": 60,
+   "total_n": 150
+  },
+  "E95-H1-compose": {
+   "composition": {
+    "accepted": 60,
+    "evaluations": 27918,
+    "fallbacks": 0,
+    "families": 9,
+    "found": 6,
+    "n": 90,
+    "per_domain": {
+     "cyber": {
+      "accepted": 30,
+      "n": 30
+     },
+     "science": {
+      "accepted": 20,
+      "n": 30
+     },
+     "software": {
+      "accepted": 10,
+      "n": 30
+     }
+    },
+    "rate": 0.6667,
+    "seconds": 41.24
+   },
+   "evaluations": 46530,
+   "familiar": {
+    "accepted": 56,
+    "evaluations": 18612,
+    "fallbacks": 0,
+    "families": 6,
+    "found": 6,
+    "n": 60,
+    "per_domain": {
+     "cyber": {
+      "accepted": 19,
+      "n": 20
+     },
+     "science": {
+      "accepted": 19,
+      "n": 20
+     },
+     "software": {
+      "accepted": 18,
+      "n": 20
+     }
+    },
+    "rate": 0.9333,
+    "seconds": 28.59
+   },
+   "seconds": 69.83,
+   "total_accepted": 116,
+   "total_n": 150
+  },
+  "E95-H2-nested": {
+   "composition": {
+    "accepted": 60,
+    "evaluations": 54630,
+    "fallbacks": 0,
+    "families": 9,
+    "found": 6,
+    "n": 90,
+    "per_domain": {
+     "cyber": {
+      "accepted": 30,
+      "n": 30
+     },
+     "science": {
+      "accepted": 20,
+      "n": 30
+     },
+     "software": {
+      "accepted": 10,
+      "n": 30
+     }
+    },
+    "rate": 0.6667,
+    "seconds": 78.25
+   },
+   "evaluations": 73242,
+   "familiar": {
+    "accepted": 56,
+    "evaluations": 18612,
+    "fallbacks": 0,
+    "families": 6,
+    "found": 6,
+    "n": 60,
+    "per_domain": {
+     "cyber": {
+      "accepted": 19,
+      "n": 20
+     },
+     "science": {
+      "accepted": 19,
+      "n": 20
+     },
+     "software": {
+      "accepted": 18,
+      "n": 20
+     }
+    },
+    "rate": 0.9333,
+    "seconds": 29.28
+   },
+   "seconds": 107.53,
+   "total_accepted": 116,
+   "total_n": 150
+  },
+  "E95-H3-guarded": {
+   "composition": {
+    "accepted": 60,
+    "evaluations": 27918,
+    "fallbacks": 0,
+    "families": 9,
+    "found": 6,
+    "n": 90,
+    "per_domain": {
+     "cyber": {
+      "accepted": 30,
+      "n": 30
+     },
+     "science": {
+      "accepted": 20,
+      "n": 30
+     },
+     "software": {
+      "accepted": 10,
+      "n": 30
+     }
+    },
+    "rate": 0.6667,
+    "seconds": 43.41
+   },
+   "evaluations": 46530,
+   "familiar": {
+    "accepted": 56,
+    "evaluations": 18612,
+    "fallbacks": 0,
+    "families": 6,
+    "found": 6,
+    "n": 60,
+    "per_domain": {
+     "cyber": {
+      "accepted": 19,
+      "n": 20
+     },
+     "science": {
+      "accepted": 19,
+      "n": 20
+     },
+     "software": {
+      "accepted": 18,
+      "n": 20
+     }
+    },
+    "rate": 0.9333,
+    "seconds": 29.16
+   },
+   "seconds": 72.57,
+   "total_accepted": 116,
+   "total_n": 150
+  },
+  "E95-H4-adaptive": {
+   "composition": {
+    "accepted": 60,
+    "evaluations": 27918,
+    "fallbacks": 0,
+    "families": 9,
+    "found": 6,
+    "n": 90,
+    "per_domain": {
+     "cyber": {
+      "accepted": 30,
+      "n": 30
+     },
+     "science": {
+      "accepted": 20,
+      "n": 30
+     },
+     "software": {
+      "accepted": 10,
+      "n": 30
+     }
+    },
+    "rate": 0.6667,
+    "seconds": 43.77
+   },
+   "evaluations": 27954,
+   "familiar": {
+    "accepted": 60,
+    "evaluations": 36,
+    "fallbacks": 0,
+    "families": 6,
+    "found": 6,
+    "n": 60,
+    "per_domain": {
+     "cyber": {
+      "accepted": 20,
+      "n": 20
+     },
+     "science": {
+      "accepted": 20,
+      "n": 20
+     },
+     "software": {
+      "accepted": 20,
+      "n": 20
+     }
+    },
+    "rate": 1.0,
+    "seconds": 0.04
+   },
+   "seconds": 43.81,
+   "total_accepted": 120,
+   "total_n": 150
+  }
+ },
+ "heldout": {
+  "E95-H0-atom": {
+   "composition": {
+    "accepted": 0,
+    "evaluations": 54,
+    "fallbacks": 0,
+    "families": 9,
+    "found": 0,
+    "n": 90,
+    "per_domain": {
+     "cyber": {
+      "accepted": 0,
+      "n": 30
+     },
+     "science": {
+      "accepted": 0,
+      "n": 30
+     },
+     "software": {
+      "accepted": 0,
+      "n": 30
+     }
+    },
+    "rate": 0.0,
+    "seconds": 0.23
+   },
+   "familiar": {
+    "accepted": 60,
+    "evaluations": 36,
+    "fallbacks": 0,
+    "families": 6,
+    "found": 6,
+    "n": 60,
+    "per_domain": {
+     "cyber": {
+      "accepted": 20,
+      "n": 20
+     },
+     "science": {
+      "accepted": 20,
+      "n": 20
+     },
+     "software": {
+      "accepted": 20,
+      "n": 20
+     }
+    },
+    "rate": 1.0,
+    "seconds": 0.06
+   },
+   "novel": {
+    "accepted": 60,
+    "evaluations": 36,
+    "fallbacks": 0,
+    "families": 6,
+    "found": 6,
+    "n": 60,
+    "per_domain": {
+     "cyber": {
+      "accepted": 20,
+      "n": 20
+     },
+     "science": {
+      "accepted": 20,
+      "n": 20
+     },
+     "software": {
+      "accepted": 20,
+      "n": 20
+     }
+    },
+    "rate": 1.0,
+    "seconds": 0.05
+   }
+  },
+  "E95-H1-compose": {
+   "composition": {
+    "accepted": 79,
+    "evaluations": 27918,
+    "fallbacks": 0,
+    "families": 9,
+    "found": 8,
+    "n": 90,
+    "per_domain": {
+     "cyber": {
+      "accepted": 29,
+      "n": 30
+     },
+     "science": {
+      "accepted": 30,
+      "n": 30
+     },
+     "software": {
+      "accepted": 20,
+      "n": 30
+     }
+    },
+    "rate": 0.8778,
+    "seconds": 43.09
+   },
+   "familiar": {
+    "accepted": 56,
+    "evaluations": 18612,
+    "fallbacks": 0,
+    "families": 6,
+    "found": 6,
+    "n": 60,
+    "per_domain": {
+     "cyber": {
+      "accepted": 19,
+      "n": 20
+     },
+     "science": {
+      "accepted": 19,
+      "n": 20
+     },
+     "software": {
+      "accepted": 18,
+      "n": 20
+     }
+    },
+    "rate": 0.9333,
+    "seconds": 29.65
+   },
+   "novel": {
+    "accepted": 56,
+    "evaluations": 18612,
+    "fallbacks": 0,
+    "families": 6,
+    "found": 6,
+    "n": 60,
+    "per_domain": {
+     "cyber": {
+      "accepted": 20,
+      "n": 20
+     },
+     "science": {
+      "accepted": 18,
+      "n": 20
+     },
+     "software": {
+      "accepted": 18,
+      "n": 20
+     }
+    },
+    "rate": 0.9333,
+    "seconds": 29.57
+   }
+  },
+  "E95-H2-nested": {
+   "composition": {
+    "accepted": 79,
+    "evaluations": 36822,
+    "fallbacks": 0,
+    "families": 9,
+    "found": 8,
+    "n": 90,
+    "per_domain": {
+     "cyber": {
+      "accepted": 29,
+      "n": 30
+     },
+     "science": {
+      "accepted": 30,
+      "n": 30
+     },
+     "software": {
+      "accepted": 20,
+      "n": 30
+     }
+    },
+    "rate": 0.8778,
+    "seconds": 55.91
+   },
+   "familiar": {
+    "accepted": 56,
+    "evaluations": 18612,
+    "fallbacks": 0,
+    "families": 6,
+    "found": 6,
+    "n": 60,
+    "per_domain": {
+     "cyber": {
+      "accepted": 19,
+      "n": 20
+     },
+     "science": {
+      "accepted": 19,
+      "n": 20
+     },
+     "software": {
+      "accepted": 18,
+      "n": 20
+     }
+    },
+    "rate": 0.9333,
+    "seconds": 28.78
+   },
+   "novel": {
+    "accepted": 56,
+    "evaluations": 18612,
+    "fallbacks": 0,
+    "families": 6,
+    "found": 6,
+    "n": 60,
+    "per_domain": {
+     "cyber": {
+      "accepted": 20,
+      "n": 20
+     },
+     "science": {
+      "accepted": 18,
+      "n": 20
+     },
+     "software": {
+      "accepted": 18,
+      "n": 20
+     }
+    },
+    "rate": 0.9333,
+    "seconds": 29.66
+   }
+  },
+  "E95-H3-guarded": {
+   "composition": {
+    "accepted": 79,
+    "evaluations": 27918,
+    "fallbacks": 0,
+    "families": 9,
+    "found": 8,
+    "n": 90,
+    "per_domain": {
+     "cyber": {
+      "accepted": 29,
+      "n": 30
+     },
+     "science": {
+      "accepted": 30,
+      "n": 30
+     },
+     "software": {
+      "accepted": 20,
+      "n": 30
+     }
+    },
+    "rate": 0.8778,
+    "seconds": 44.13
+   },
+   "familiar": {
+    "accepted": 56,
+    "evaluations": 18612,
+    "fallbacks": 0,
+    "families": 6,
+    "found": 6,
+    "n": 60,
+    "per_domain": {
+     "cyber": {
+      "accepted": 19,
+      "n": 20
+     },
+     "science": {
+      "accepted": 19,
+      "n": 20
+     },
+     "software": {
+      "accepted": 18,
+      "n": 20
+     }
+    },
+    "rate": 0.9333,
+    "seconds": 29.77
+   },
+   "novel": {
+    "accepted": 56,
+    "evaluations": 18612,
+    "fallbacks": 0,
+    "families": 6,
+    "found": 6,
+    "n": 60,
+    "per_domain": {
+     "cyber": {
+      "accepted": 20,
+      "n": 20
+     },
+     "science": {
+      "accepted": 18,
+      "n": 20
+     },
+     "software": {
+      "accepted": 18,
+      "n": 20
+     }
+    },
+    "rate": 0.9333,
+    "seconds": 29.29
+   }
+  },
+  "E95-H4-adaptive": {
+   "composition": {
+    "accepted": 79,
+    "evaluations": 27918,
+    "fallbacks": 0,
+    "families": 9,
+    "found": 8,
+    "n": 90,
+    "per_domain": {
+     "cyber": {
+      "accepted": 29,
+      "n": 30
+     },
+     "science": {
+      "accepted": 30,
+      "n": 30
+     },
+     "software": {
+      "accepted": 20,
+      "n": 30
+     }
+    },
+    "rate": 0.8778,
+    "seconds": 44.01
+   },
+   "familiar": {
+    "accepted": 60,
+    "evaluations": 36,
+    "fallbacks": 0,
+    "families": 6,
+    "found": 6,
+    "n": 60,
+    "per_domain": {
+     "cyber": {
+      "accepted": 20,
+      "n": 20
+     },
+     "science": {
+      "accepted": 20,
+      "n": 20
+     },
+     "software": {
+      "accepted": 20,
+      "n": 20
+     }
+    },
+    "rate": 1.0,
+    "seconds": 0.05
+   },
+   "novel": {
+    "accepted": 60,
+    "evaluations": 36,
+    "fallbacks": 0,
+    "families": 6,
+    "found": 6,
+    "n": 60,
+    "per_domain": {
+     "cyber": {
+      "accepted": 20,
+      "n": 20
+     },
+     "science": {
+      "accepted": 20,
+      "n": 20
+     },
+     "software": {
+      "accepted": 20,
+      "n": 20
+     }
+    },
+    "rate": 1.0,
+    "seconds": 0.2
+   }
+  }
+ },
+ "manifest_sha256": "4992d3b450f8eaa34e4f6650d8641a23536837e5c36840878aeaeb2fc57d3bc1",
+ "schema": "cain.e95.benchmark.v1",
+ "seeds": {
+  "atoms": 9501,
+  "dev_comp": 9503,
+  "familiar": 9502,
+  "held_comp": 9505,
+  "novel": 9504
+ },
+ "selection": {
+  "baseline_composition": 0,
+  "dev_composition": 60,
+  "promoted_after_revision": "E95-H5-revised",
+  "selected": "E95-H4-adaptive"
+ },
+ "transfer": {
+  "cyber": {
+   "delta_accepted": 0,
+   "own_macros": {
+    "accepted": 29,
+    "evaluations": 9306,
+    "fallbacks": 0,
+    "families": 3,
+    "found": 3,
+    "n": 30,
+    "per_domain": {
+     "cyber": {
+      "accepted": 29,
+      "n": 30
+     },
+     "science": {
+      "accepted": 0,
+      "n": 0
+     },
+     "software": {
+      "accepted": 0,
+      "n": 0
+     }
+    },
+    "rate": 0.9667,
+    "seconds": 14.49
+   },
+   "software_macros": {
+    "accepted": 29,
+    "evaluations": 9306,
+    "fallbacks": 0,
+    "families": 3,
+    "found": 3,
+    "n": 30,
+    "per_domain": {
+     "cyber": {
+      "accepted": 29,
+      "n": 30
+     },
+     "science": {
+      "accepted": 0,
+      "n": 0
+     },
+     "software": {
+      "accepted": 0,
+      "n": 0
+     }
+    },
+    "rate": 0.9667,
+    "seconds": 14.25
+   }
+  },
+  "science": {
+   "delta_accepted": 0,
+   "own_macros": {
+    "accepted": 30,
+    "evaluations": 9306,
+    "fallbacks": 0,
+    "families": 3,
+    "found": 3,
+    "n": 30,
+    "per_domain": {
+     "cyber": {
+      "accepted": 0,
+      "n": 0
+     },
+     "science": {
+      "accepted": 30,
+      "n": 30
+     },
+     "software": {
+      "accepted": 0,
+      "n": 0
+     }
+    },
+    "rate": 1.0,
+    "seconds": 15.15
+   },
+   "software_macros": {
+    "accepted": 30,
+    "evaluations": 9306,
+    "fallbacks": 0,
+    "families": 3,
+    "found": 3,
+    "n": 30,
+    "per_domain": {
+     "cyber": {
+      "accepted": 0,
+      "n": 0
+     },
+     "science": {
+      "accepted": 30,
+      "n": 30
+     },
+     "software": {
+      "accepted": 0,
+      "n": 0
+     }
+    },
+    "rate": 1.0,
+    "seconds": 14.62
+   }
+  }
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "schema": "cain42.e402r.public_check.v1",
+ "checked_at": "2026-11-26T20:24:36Z",
+ "surfaces": [
+  {
+   "surface": "cainstudio",
+   "page": true,
+   "snapshot": true,
+   "first_block": "e401m-front",
+   "e402r_top5": true,
+   "order_ok": true,
+   "verifier_page": true
+  },
+  {
+   "surface": "mcpgate",
+   "page": true,
+   "snapshot": true,
+   "first_block": "e401m-front",
+   "e402r_top5": true,
+   "order_ok": true,
+   "verifier_page": true
+  },
+  {
+   "surface": "clawx",
+   "page": true,
+   "snapshot": true,
+   "first_block": "e401m-front",
+   "e402r_top5": true,
+   "order_ok": true,
+   "verifier_page": true
+  },
+  {
+   "surface": "hf",
+   "page": true,
+   "snapshot": true,
+   "first_block": "e402r-front",
+   "e402r_top5": true,
+   "order_ok": true,
+   "verifier_page": true
+  }
+ ],
+ "all_pass": true,
+ "seal": "OMEGA-000000472",
+ "verdict": "CROSS_HOST_EPOCH_ROTATION_SUPPORTED"
+}

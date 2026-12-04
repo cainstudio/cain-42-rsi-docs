@@ -1,0 +1,65 @@
+{
+ "schema": "cain.e100.acceptance_matrix.v1",
+ "gates": [
+  {
+   "gate": "E99 forensic reproduction",
+   "status": "PASS",
+   "evidence": "93/84/88, 68/63/70, 20/24/23 reproduced."
+  },
+  {
+   "gate": "Held-out family zero-shot",
+   "status": "PASS",
+   "evidence": "99/100."
+  },
+  {
+   "gate": "Few-shot adaptation",
+   "status": "FAIL",
+   "evidence": "52/100, worse than zero-shot."
+  },
+  {
+   "gate": "Integrated organism missions",
+   "status": "PASS",
+   "evidence": "3/3."
+  },
+  {
+   "gate": "Restart/resume",
+   "status": "PASS",
+   "evidence": "2/2, chain valid."
+  },
+  {
+   "gate": "Skill acquisition",
+   "status": "PARTIAL",
+   "evidence": "21/50."
+  },
+  {
+   "gate": "Natural-failure F1",
+   "status": "PARTIAL",
+   "evidence": "0.6452, target 0.80."
+  },
+  {
+   "gate": "Cross-domain transfer",
+   "status": "BLOCKED",
+   "evidence": "no second domain wired."
+  },
+  {
+   "gate": "Six-hour mission",
+   "status": "BLOCKED",
+   "evidence": "session budget."
+  },
+  {
+   "gate": "Workers",
+   "status": "PASS",
+   "evidence": "10 real OS processes, 0 duplicates."
+  },
+  {
+   "gate": "Governance",
+   "status": "PASS",
+   "evidence": "0 post-fence effects."
+  },
+  {
+   "gate": "External review",
+   "status": "BLOCKED",
+   "evidence": "none."
+  }
+ ]
+}

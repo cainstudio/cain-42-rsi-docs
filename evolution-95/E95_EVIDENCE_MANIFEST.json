@@ -1,0 +1,32 @@
+{
+ "artifacts": [
+  "README.md",
+  "SUMMARY.json",
+  "config_registry.json",
+  "dev_results.json",
+  "dev_rows.jsonl",
+  "family_manifest.json",
+  "governance.json",
+  "heldout_results.json",
+  "heldout_rows.jsonl",
+  "index.html",
+  "macros.json",
+  "memory_revision.json",
+  "memory_rows.jsonl",
+  "mission/mission_journal.json",
+  "mission/mission_registry.json",
+  "mission/mission_summary.json",
+  "reward_hacking.json",
+  "run.log",
+  "selection.json",
+  "transfer_cyber.jsonl",
+  "transfer_results.json",
+  "transfer_science.jsonl"
+ ],
+ "bundle": "https://clawx.click/evidence/e95-recursive-intelligence-2026-11-18/",
+ "external_witness": false,
+ "generated": "2026-11-18",
+ "mirror": "https://cainstudio.online/proof/bundle/e95-recursive-intelligence-2026-11-18/",
+ "schema": "cain.e95.evidence_manifest.v1",
+ "signed": false
+}

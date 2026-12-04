@@ -1,0 +1,126 @@
+{
+  "schema": "cain42.sovereign.evo02.traceability_matrix.v1",
+  "generated": "2026-10-12",
+  "mappings": [
+    {
+      "invariant_id": "I1",
+      "statement": "No protected execution without valid permit",
+      "module": "cain_action_envelope.py",
+      "component": "ActionEnvelopeGate",
+      "test": "tests/test_evolution_2_adversarial.py::test_adversarial_12_no_valid_permit_no_execution",
+      "status": "IMPLEMENTED_AND_TESTED"
+    },
+    {
+      "invariant_id": "I2",
+      "statement": "No execution with invalid or unpinned signature",
+      "module": "cain_crypto_identity.py",
+      "component": "ActionPermit.verify_signature",
+      "test": "tests/test_evolution_2_adversarial.py::test_adversarial_3_forged_signature_rejected",
+      "status": "IMPLEMENTED_AND_TESTED"
+    },
+    {
+      "invariant_id": "I3",
+      "statement": "No execution from revoked identity",
+      "module": "cain_crypto_identity.py",
+      "component": "CryptoIdentityRecord.is_valid",
+      "test": "tests/test_evolution_2_adversarial.py::test_adversarial_3_key_rotation_and_revocation",
+      "status": "IMPLEMENTED_AND_TESTED"
+    },
+    {
+      "invariant_id": "I4",
+      "statement": "No execution with expired permit",
+      "module": "cain_action_envelope.py",
+      "component": "ActionEnvelopeGate.evaluate_and_consume",
+      "test": "tests/test_evolution_2_adversarial.py::test_adversarial_2_expired_permit_rejected",
+      "status": "IMPLEMENTED_AND_TESTED"
+    },
+    {
+      "invariant_id": "I5",
+      "statement": "No execution where bound digest != called digest",
+      "module": "cain_action_envelope.py",
+      "component": "ActionEnvelopeGate.evaluate_and_consume",
+      "test": "tests/test_evolution_2_adversarial.py::test_adversarial_1_modified_action_rejected",
+      "status": "IMPLEMENTED_AND_TESTED"
+    },
+    {
+      "invariant_id": "I6",
+      "statement": "No execution outside authorized resource scope",
+      "module": "cain_action_envelope.py",
+      "component": "ActionEnvelopeGate.evaluate_and_consume",
+      "test": "tests/test_evolution_2_adversarial.py::test_adversarial_1_modified_action_rejected",
+      "status": "IMPLEMENTED_AND_TESTED"
+    },
+    {
+      "invariant_id": "I7",
+      "statement": "Single-use permit nonce replay prevention",
+      "module": "cain_crypto_identity.py",
+      "component": "AppendOnlyLedger & ActionEnvelopeGate",
+      "test": "tests/test_evolution_2_adversarial.py::test_adversarial_2_replay_rejected",
+      "status": "IMPLEMENTED_AND_TESTED"
+    },
+    {
+      "invariant_id": "I8",
+      "statement": "Solver UNKNOWN / timeout fails closed to DENY",
+      "module": "cain_action_envelope.py",
+      "component": "ActionEnvelopeGate.solver_status",
+      "test": "tests/test_evolution_2_adversarial.py::test_adversarial_7_solver_unknown_fails_closed",
+      "status": "IMPLEMENTED_AND_TESTED"
+    },
+    {
+      "invariant_id": "I9",
+      "statement": "Contradictory policy rules trigger conflict error",
+      "module": "cain_policy_compiler.py",
+      "component": "CainPolicyCompiler.detect_conflicts",
+      "test": "tests/test_evolution_2_adversarial.py::test_adversarial_5_policy_conflict_rejected",
+      "status": "IMPLEMENTED_AND_TESTED"
+    },
+    {
+      "invariant_id": "I10",
+      "statement": "Natural language drafts cannot execute directly",
+      "module": "cain_policy_compiler.py",
+      "component": "draft_from_natural_language",
+      "test": "tests/test_evolution_2_adversarial.py::test_adversarial_5_natural_language_draft_untrusted",
+      "status": "IMPLEMENTED_AND_TESTED"
+    },
+    {
+      "invariant_id": "I11",
+      "statement": "Context compression cannot remove deny or approval facts",
+      "module": "cain_policy_compiler.py",
+      "component": "SemanticContextReducer.reduce_context",
+      "test": "tests/test_evolution_2_adversarial.py::test_adversarial_6_context_compression_preserves_deny",
+      "status": "IMPLEMENTED_AND_TESTED"
+    },
+    {
+      "invariant_id": "I12",
+      "statement": "Concurrent single-use permit consumption allows exactly once",
+      "module": "cain_action_envelope.py",
+      "component": "ActionEnvelopeGate._consumed_permits",
+      "test": "tests/test_evolution_2_adversarial.py::test_adversarial_8_concurrent_permit_consumption_exactly_once",
+      "status": "IMPLEMENTED_AND_TESTED"
+    },
+    {
+      "invariant_id": "I13",
+      "statement": "Heap allocation burst transitions to suspicious state and blocks calls",
+      "module": "cain_heap_firewall.rs",
+      "component": "CainHeapFirewall.record_allocation",
+      "test": "tests/test_evolution_2_adversarial.py::test_adversarial_9_heap_firewall_burst_and_quarantine",
+      "status": "IMPLEMENTED_AND_TESTED"
+    },
+    {
+      "invariant_id": "I14",
+      "statement": "View change invalidates ephemeral in-flight authorizations",
+      "module": "cain_failover_daemon.py",
+      "component": "CainFailoverDaemon.trigger_view_change",
+      "test": "tests/test_evolution_2_adversarial.py::test_adversarial_10_failover_view_change_invalidates_stale_authorizations",
+      "status": "IMPLEMENTED_AND_TESTED"
+    },
+    {
+      "invariant_id": "I15",
+      "statement": "Desktop target shifts immediately before execution are blocked",
+      "module": "cain_desktop_bridge.py",
+      "component": "CainDesktopGovernanceBridge.authorize_and_execute",
+      "test": "tests/test_evolution_2_adversarial.py::test_adversarial_11_desktop_target_toctou_detected",
+      "status": "IMPLEMENTED_AND_TESTED"
+    }
+  ]
+}

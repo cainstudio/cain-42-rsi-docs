@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "properties": {
+    "allowed_trust_domains": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "created_at": {
+      "type": "number"
+    },
+    "credential_issuer": {
+      "type": "string"
+    },
+    "deployment_id": {
+      "type": "string"
+    },
+    "framework": {
+      "type": "string"
+    },
+    "identity_id": {
+      "type": "string"
+    },
+    "lifecycle": {
+      "enum": [
+        "PROVISIONING",
+        "ACTIVE",
+        "SUSPENDED",
+        "REVOKED",
+        "DECOMMISSIONED",
+        "EXPIRED"
+      ]
+    },
+    "model_provider": {
+      "type": "string"
+    },
+    "org": {
+      "type": "string"
+    },
+    "owner": {
+      "type": "string"
+    },
+    "owner_role": {
+      "type": "string"
+    },
+    "policy_ref": {
+      "type": "string"
+    },
+    "previous_digest": {
+      "type": "string"
+    },
+    "public_key_b64": {
+      "type": "string"
+    },
+    "registration_evidence_digest": {
+      "type": "string"
+    },
+    "runtime_id": {
+      "type": "string"
+    },
+    "schema": {
+      "const": "cain61.agent.identity.v1"
+    },
+    "spiffe_id": {
+      "type": "string"
+    },
+    "tool_provider": {
+      "type": "string"
+    },
+    "trust_domain": {
+      "type": "string"
+    },
+    "version": {
+      "minimum": 1,
+      "type": "integer"
+    }
+  },
+  "required": [
+    "schema",
+    "identity_id",
+    "org",
+    "owner",
+    "owner_role",
+    "deployment_id",
+    "runtime_id",
+    "trust_domain",
+    "created_at",
+    "public_key_b64",
+    "lifecycle"
+  ],
+  "title": "CAIN E61 Agent Identity",
+  "type": "object"
+}

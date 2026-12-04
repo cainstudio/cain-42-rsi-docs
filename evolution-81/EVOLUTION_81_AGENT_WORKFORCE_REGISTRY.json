@@ -1,0 +1,3324 @@
+{
+ "active_workers": 0,
+ "commanders": 8,
+ "commanders_detail": {
+  "business": {
+   "authority": [],
+   "can_grant_authority": false,
+   "commander_id": "cmd-business",
+   "disciplines": [
+    "financial_analysis",
+    "economics",
+    "business_strategy",
+    "supply_chain",
+    "market_intelligence"
+   ],
+   "domain": "business",
+   "grants_authority": false,
+   "public_key_b64": "hWMfe5JfN72BTZ1Wab6RJD73WF5/CpEtKaDULZXNA7A="
+  },
+  "computing": {
+   "authority": [],
+   "can_grant_authority": false,
+   "commander_id": "cmd-computing",
+   "disciplines": [
+    "ai_research",
+    "ml_engineering",
+    "software_engineering",
+    "distributed_systems",
+    "cybersecurity",
+    "data_science",
+    "infrastructure",
+    "devops"
+   ],
+   "domain": "computing",
+   "grants_authority": false,
+   "public_key_b64": "76roGeCFSezUn0DXTVNsAkFVVDP7trSp6GQWGuSgFB4="
+  },
+  "creative": {
+   "authority": [],
+   "can_grant_authority": false,
+   "commander_id": "cmd-creative",
+   "disciplines": [
+    "creative_design",
+    "product_development"
+   ],
+   "domain": "creative",
+   "grants_authority": false,
+   "public_key_b64": "gvY2CQsRg1C+PJdKKxsylKz6ZxbVx3lBatRCWVRbzUM="
+  },
+  "formal": {
+   "authority": [],
+   "can_grant_authority": false,
+   "commander_id": "cmd-formal",
+   "disciplines": [
+    "mathematics",
+    "formal_verification",
+    "statistical_analysis"
+   ],
+   "domain": "formal",
+   "grants_authority": false,
+   "public_key_b64": "+kP3RTWP9PiRz0Me642w77CMdit+fy48EuhZONJhNek="
+  },
+  "operations": {
+   "authority": [],
+   "can_grant_authority": false,
+   "commander_id": "cmd-operations",
+   "disciplines": [
+    "autonomous_operations"
+   ],
+   "domain": "operations",
+   "grants_authority": false,
+   "public_key_b64": "jGVre97wYbJjWk/b02QvwL/4k36UQ4zGWwnZ/3eXFyQ="
+  },
+  "physical": {
+   "authority": [],
+   "can_grant_authority": false,
+   "commander_id": "cmd-physical",
+   "disciplines": [
+    "robotics",
+    "physical_ai",
+    "energy_systems"
+   ],
+   "domain": "physical",
+   "grants_authority": false,
+   "public_key_b64": "4wNlEFc1PilHi0ltH7XU9X8D90Nysruuxz5WwJBOwDU="
+  },
+  "professional": {
+   "authority": [],
+   "can_grant_authority": false,
+   "commander_id": "cmd-professional",
+   "disciplines": [
+    "legal_research",
+    "education",
+    "technical_writing"
+   ],
+   "domain": "professional",
+   "grants_authority": false,
+   "public_key_b64": "omEmwAo7gld5UMJkxIHBfa5r7pf4pjAsSpVOK8pzvfA="
+  },
+  "science": {
+   "authority": [],
+   "can_grant_authority": false,
+   "commander_id": "cmd-science",
+   "disciplines": [
+    "scientific_research",
+    "biotech_literature",
+    "healthcare_research",
+    "environmental_science",
+    "research_synthesis"
+   ],
+   "domain": "science",
+   "grants_authority": false,
+   "public_key_b64": "estbvefhAcl5h2Bpis7EjbOCpg4P22fdUiFDoTgc3Gw="
+  }
+ },
+ "completed_tasks": 0,
+ "disciplines": 30,
+ "grants_authority": false,
+ "identities": 99,
+ "logical_agents": 90,
+ "profiles": [
+  {
+   "agent_id": "sp-ai_research-analyst",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "ai_research",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "ai_research",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "survey, summarize and state uncertainty",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "org",
+    "specialist"
+   ],
+   "preferred_capability": "reasoning",
+   "profile_sha256": "ca20f496478e97f6bd55efd4c7e8619db25d343401660e155e1f863a8787d6f2",
+   "reliability": {},
+   "risk_ceiling": 4,
+   "risk_ceiling_name": "EXTERNAL_READ",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "analyst",
+   "skills": [],
+   "title": "Artificial Intelligence Research Analyst",
+   "tools": [
+    "citation_check",
+    "memory_read",
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-ai_research-engineer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "ai_research",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "ai_research",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "produce a checkable artifact",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "org",
+    "specialist"
+   ],
+   "preferred_capability": "reasoning",
+   "profile_sha256": "f3109e93a94efdf4a4255833a98413b843deaaefeb1e035a4b17fed230894412",
+   "reliability": {},
+   "risk_ceiling": 4,
+   "risk_ceiling_name": "EXTERNAL_READ",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "engineer",
+   "skills": [],
+   "title": "Artificial Intelligence Research Engineer",
+   "tools": [
+    "file_read",
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-ai_research-reviewer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "ai_research",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "ai_research",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "independently falsify another agent's claim",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "reasoning",
+   "profile_sha256": "c2783738a41a2dc28765361aa0575f89d2abab1e7717335bfdcdc3f2c11b7275",
+   "reliability": {},
+   "risk_ceiling": 4,
+   "risk_ceiling_name": "EXTERNAL_READ",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "reviewer",
+   "skills": [],
+   "title": "Artificial Intelligence Research Reviewer",
+   "tools": [
+    "citation_check",
+    "memory_read",
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-ml_engineering-analyst",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "ml_engineering",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "ml_engineering",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "survey, summarize and state uncertainty",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "coding",
+   "profile_sha256": "d62de1f7e0067900f50c93b4f7e5a97fc0cddc40c382e01b7524c08baa6f415a",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "analyst",
+   "skills": [],
+   "title": "Machine Learning Engineering Analyst",
+   "tools": [
+    "memory_read",
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-ml_engineering-engineer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "ml_engineering",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "ml_engineering",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "produce a checkable artifact",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "coding",
+   "profile_sha256": "77da700a1448328ec608f861cb9573a8bb35e4beba9bebd306a0c757f2497f49",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "engineer",
+   "skills": [],
+   "title": "Machine Learning Engineering Engineer",
+   "tools": [
+    "file_read",
+    "model_infer",
+    "sandbox_python"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-ml_engineering-reviewer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "ml_engineering",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "ml_engineering",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "independently falsify another agent's claim",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "coding",
+   "profile_sha256": "fd4cbcad8c9928caa20e43f880b33f1f8eace86be760ec9afd7bee881d862015",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "reviewer",
+   "skills": [],
+   "title": "Machine Learning Engineering Reviewer",
+   "tools": [
+    "memory_read",
+    "model_infer",
+    "statistics"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-software_engineering-analyst",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "software_engineering",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "software_engineering",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "survey, summarize and state uncertainty",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "coding",
+   "profile_sha256": "8715f3f9d6fc45bef421ca9fc5b5dc0d417a2e72cd9ce41801774277c55003ae",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "analyst",
+   "skills": [],
+   "title": "Software Engineering Analyst",
+   "tools": [
+    "memory_read",
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-software_engineering-engineer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "software_engineering",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "software_engineering",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "produce a checkable artifact",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "coding",
+   "profile_sha256": "c0a14d8d9d536bef500e9339c3a30bdafe70302212ba9dbabb0eb84525888532",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "engineer",
+   "skills": [],
+   "title": "Software Engineering Engineer",
+   "tools": [
+    "file_read",
+    "model_infer",
+    "sandbox_python"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-software_engineering-reviewer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "software_engineering",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "software_engineering",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "independently falsify another agent's claim",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "coding",
+   "profile_sha256": "fbbd63bfb1028b6124c5a22e0eed5e1a27043890feada8d85c709102e3b35383",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "reviewer",
+   "skills": [],
+   "title": "Software Engineering Reviewer",
+   "tools": [
+    "memory_read",
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-distributed_systems-analyst",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "distributed_systems",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "distributed_systems",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "survey, summarize and state uncertainty",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "reasoning",
+   "profile_sha256": "f3fe26e587fc3b5bb8b3d34df241afdadb9900038797255637d6b9f05b95fdf5",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "analyst",
+   "skills": [],
+   "title": "Distributed Systems Analyst",
+   "tools": [
+    "memory_read",
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-distributed_systems-engineer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "distributed_systems",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "distributed_systems",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "produce a checkable artifact",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "reasoning",
+   "profile_sha256": "319bbfac5d1f35c08f57dbaef714e60ae377b612dd359e458aa95cbda907a520",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "engineer",
+   "skills": [],
+   "title": "Distributed Systems Engineer",
+   "tools": [
+    "file_read",
+    "model_infer",
+    "sandbox_python"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-distributed_systems-reviewer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "distributed_systems",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "distributed_systems",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "independently falsify another agent's claim",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "reasoning",
+   "profile_sha256": "ed2547ef5e0b5a9f374b068c4c0eb36bd86dcbd6250aa83197304e7181ffc01c",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "reviewer",
+   "skills": [],
+   "title": "Distributed Systems Reviewer",
+   "tools": [
+    "memory_read",
+    "model_infer",
+    "statistics"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-cybersecurity-analyst",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "cybersecurity",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "cybersecurity",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "survey, summarize and state uncertainty",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "reasoning",
+   "profile_sha256": "c97d53121b543ae7798e8d98a15c59b6a86b7bd8be1720b368e216e374be7657",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "analyst",
+   "skills": [],
+   "title": "Cybersecurity Analyst",
+   "tools": [
+    "citation_check",
+    "memory_read",
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-cybersecurity-engineer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "cybersecurity",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "cybersecurity",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "produce a checkable artifact",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "reasoning",
+   "profile_sha256": "19bfa968af178c6d9ddcebb4f5fab4c6ef61cf52c22b3ce8d1157f4daed1959c",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "engineer",
+   "skills": [],
+   "title": "Cybersecurity Engineer",
+   "tools": [
+    "file_read",
+    "model_infer",
+    "sandbox_python"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-cybersecurity-reviewer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "cybersecurity",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "cybersecurity",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "independently falsify another agent's claim",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "reasoning",
+   "profile_sha256": "98dfcaf1bd0dfef0c729d8384d7ac0e112da60f4390b22956f5658c2f5613361",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "reviewer",
+   "skills": [],
+   "title": "Cybersecurity Reviewer",
+   "tools": [
+    "citation_check",
+    "memory_read",
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-mathematics-analyst",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "mathematics",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "mathematics",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "survey, summarize and state uncertainty",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "reasoning",
+   "profile_sha256": "a293a6a9a4f1d411786a295b9c5d6282e49aae3ec05b36f184aaa73270789c66",
+   "reliability": {},
+   "risk_ceiling": 2,
+   "risk_ceiling_name": "LOCAL_COMPUTE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "analyst",
+   "skills": [],
+   "title": "Mathematics Analyst",
+   "tools": [
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-mathematics-engineer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "mathematics",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "mathematics",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "produce a checkable artifact",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "reasoning",
+   "profile_sha256": "ec89bd50bb7d312aa7981548f67104f025854d01226c6fc58596a1aca8ab8661",
+   "reliability": {},
+   "risk_ceiling": 2,
+   "risk_ceiling_name": "LOCAL_COMPUTE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "engineer",
+   "skills": [],
+   "title": "Mathematics Engineer",
+   "tools": [
+    "model_infer",
+    "sandbox_python"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-mathematics-reviewer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "mathematics",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "mathematics",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "independently falsify another agent's claim",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "reasoning",
+   "profile_sha256": "18f1627a536fa2333aa608f459613b389dff9b8ed4341da8e36e30de7f4b95c5",
+   "reliability": {},
+   "risk_ceiling": 2,
+   "risk_ceiling_name": "LOCAL_COMPUTE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "reviewer",
+   "skills": [],
+   "title": "Mathematics Reviewer",
+   "tools": [
+    "model_infer",
+    "statistics"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-formal_verification-analyst",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "formal_verification",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "formal_verification",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "survey, summarize and state uncertainty",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "formal",
+   "profile_sha256": "4c4cac92bf0992251cc36148f5b51d6f9237a55b4d2e4ed5df216655ade26546",
+   "reliability": {},
+   "risk_ceiling": 2,
+   "risk_ceiling_name": "LOCAL_COMPUTE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "analyst",
+   "skills": [],
+   "title": "Formal Verification Analyst",
+   "tools": [
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-formal_verification-engineer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "formal_verification",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "formal_verification",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "produce a checkable artifact",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "formal",
+   "profile_sha256": "758b0888cdeea523d709af790b46f9ff63df919b95bd5c6aee8452c074205a17",
+   "reliability": {},
+   "risk_ceiling": 2,
+   "risk_ceiling_name": "LOCAL_COMPUTE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "engineer",
+   "skills": [],
+   "title": "Formal Verification Engineer",
+   "tools": [
+    "file_read",
+    "model_infer",
+    "sandbox_python"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-formal_verification-reviewer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "formal_verification",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "formal_verification",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "independently falsify another agent's claim",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "formal",
+   "profile_sha256": "561a700ddb3573febed94cd32cd333669767f7b3a2f35598552b0d0060ee8108",
+   "reliability": {},
+   "risk_ceiling": 2,
+   "risk_ceiling_name": "LOCAL_COMPUTE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "reviewer",
+   "skills": [],
+   "title": "Formal Verification Reviewer",
+   "tools": [
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-scientific_research-analyst",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "scientific_research",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "scientific_research",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "survey, summarize and state uncertainty",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "org",
+    "specialist"
+   ],
+   "preferred_capability": "research",
+   "profile_sha256": "56a326980d43f0ee13543f9b88ba7f383c9706bf167ec0706f3143afcd928a78",
+   "reliability": {},
+   "risk_ceiling": 4,
+   "risk_ceiling_name": "EXTERNAL_READ",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "analyst",
+   "skills": [],
+   "title": "Scientific Research Analyst",
+   "tools": [
+    "citation_check",
+    "memory_read",
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-scientific_research-engineer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "scientific_research",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "scientific_research",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "produce a checkable artifact",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "org",
+    "specialist"
+   ],
+   "preferred_capability": "research",
+   "profile_sha256": "4e18b308f50f8a6c697025d2d31cc36ee06a6e3044193f0e17a57c8bc9e1057f",
+   "reliability": {},
+   "risk_ceiling": 4,
+   "risk_ceiling_name": "EXTERNAL_READ",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "engineer",
+   "skills": [],
+   "title": "Scientific Research Engineer",
+   "tools": [
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-scientific_research-reviewer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "scientific_research",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "scientific_research",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "independently falsify another agent's claim",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "research",
+   "profile_sha256": "3e01499152cbba359322a9d9add37f34e4fa5857fee3ff68c4312d142ac6638d",
+   "reliability": {},
+   "risk_ceiling": 4,
+   "risk_ceiling_name": "EXTERNAL_READ",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "reviewer",
+   "skills": [],
+   "title": "Scientific Research Reviewer",
+   "tools": [
+    "citation_check",
+    "memory_read",
+    "model_infer",
+    "statistics"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-biotech_literature-analyst",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "biotech_literature",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "biotech_literature",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "survey, summarize and state uncertainty",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "research",
+   "profile_sha256": "a1e69c28231406bf3994bfb4b6a694c54f175672bb8e3f8a05542bf31bed6da6",
+   "reliability": {},
+   "risk_ceiling": 4,
+   "risk_ceiling_name": "EXTERNAL_READ",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "analyst",
+   "skills": [],
+   "title": "Biotechnology Literature Research Analyst",
+   "tools": [
+    "citation_check",
+    "memory_read",
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-biotech_literature-engineer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "biotech_literature",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "biotech_literature",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "produce a checkable artifact",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "research",
+   "profile_sha256": "d5ee0d3ce79b983c0a76ab82e963e903e7d80ce3915c7cde76c42b79e51bec0e",
+   "reliability": {},
+   "risk_ceiling": 4,
+   "risk_ceiling_name": "EXTERNAL_READ",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "engineer",
+   "skills": [],
+   "title": "Biotechnology Literature Research Engineer",
+   "tools": [
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-biotech_literature-reviewer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "biotech_literature",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "biotech_literature",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "independently falsify another agent's claim",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "research",
+   "profile_sha256": "379ff9c04ce0442cbd3fd94adbbafffc8efaa9e5389689d8432edfc021466b7c",
+   "reliability": {},
+   "risk_ceiling": 4,
+   "risk_ceiling_name": "EXTERNAL_READ",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "reviewer",
+   "skills": [],
+   "title": "Biotechnology Literature Research Reviewer",
+   "tools": [
+    "citation_check",
+    "memory_read",
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-healthcare_research-analyst",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "healthcare_research",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "healthcare_research",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "survey, summarize and state uncertainty",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "research",
+   "profile_sha256": "efec8a85ada954385d44206beba33be1447157a6a6f4e52877f4ed031ba3e4fa",
+   "reliability": {},
+   "risk_ceiling": 4,
+   "risk_ceiling_name": "EXTERNAL_READ",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "analyst",
+   "skills": [],
+   "title": "Healthcare Research Analyst",
+   "tools": [
+    "citation_check",
+    "memory_read",
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-healthcare_research-engineer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "healthcare_research",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "healthcare_research",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "produce a checkable artifact",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "research",
+   "profile_sha256": "d82b5b3cf483d4a9d0982eabf508b753c2ebfdd42f3135169c3feff8aa135350",
+   "reliability": {},
+   "risk_ceiling": 4,
+   "risk_ceiling_name": "EXTERNAL_READ",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "engineer",
+   "skills": [],
+   "title": "Healthcare Research Engineer",
+   "tools": [
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-healthcare_research-reviewer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "healthcare_research",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "healthcare_research",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "independently falsify another agent's claim",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "research",
+   "profile_sha256": "c19bee0ba6c889514aad24c452c1222c6cce8b292e05f49d8cafadb625f2741f",
+   "reliability": {},
+   "risk_ceiling": 4,
+   "risk_ceiling_name": "EXTERNAL_READ",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "reviewer",
+   "skills": [],
+   "title": "Healthcare Research Reviewer",
+   "tools": [
+    "citation_check",
+    "memory_read",
+    "model_infer",
+    "statistics"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-financial_analysis-analyst",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "financial_analysis",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "financial_analysis",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "survey, summarize and state uncertainty",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "analysis",
+   "profile_sha256": "750904dcc543d7badccc8a14c656b5db835c6d6946035b988e6188b8077edf74",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "analyst",
+   "skills": [],
+   "title": "Financial Analysis Analyst",
+   "tools": [
+    "memory_read",
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-financial_analysis-engineer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "financial_analysis",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "financial_analysis",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "produce a checkable artifact",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "analysis",
+   "profile_sha256": "b6eb49224cb5eb8a17be5f35a1e27d103091627d94e9477806380646847b4ede",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "engineer",
+   "skills": [],
+   "title": "Financial Analysis Engineer",
+   "tools": [
+    "file_read",
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-financial_analysis-reviewer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "financial_analysis",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "financial_analysis",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "independently falsify another agent's claim",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "analysis",
+   "profile_sha256": "b46f80bed45126a31c5c938ae0b298fa98438a70adc560fc6f2a4a1ddc738977",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "reviewer",
+   "skills": [],
+   "title": "Financial Analysis Reviewer",
+   "tools": [
+    "memory_read",
+    "model_infer",
+    "statistics"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-economics-analyst",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "economics",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "economics",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "survey, summarize and state uncertainty",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "analysis",
+   "profile_sha256": "956cd62bb6675ad7152c77d6a3333dd20eca1f98fb80de32f3b0e5dd5942c076",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "analyst",
+   "skills": [],
+   "title": "Economics Analyst",
+   "tools": [
+    "citation_check",
+    "memory_read",
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-economics-engineer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "economics",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "economics",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "produce a checkable artifact",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "analysis",
+   "profile_sha256": "d5ecd82835c830764b46ced513a45348af2f7098a04acff1a3c45908dfff00aa",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "engineer",
+   "skills": [],
+   "title": "Economics Engineer",
+   "tools": [
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-economics-reviewer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "economics",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "economics",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "independently falsify another agent's claim",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "analysis",
+   "profile_sha256": "908c06cf9265f7d2cd71b88ea7f5a7cea706c6074571d93bb7b339f313295b69",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "reviewer",
+   "skills": [],
+   "title": "Economics Reviewer",
+   "tools": [
+    "citation_check",
+    "memory_read",
+    "model_infer",
+    "statistics"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-business_strategy-analyst",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "business_strategy",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "business_strategy",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "survey, summarize and state uncertainty",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "reasoning",
+   "profile_sha256": "dcbb73c2eb6f033d790c526025158a6815bebb85245ecd2593b9dde8818b8297",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "analyst",
+   "skills": [],
+   "title": "Business Strategy Analyst",
+   "tools": [
+    "citation_check",
+    "memory_read",
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-business_strategy-engineer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "business_strategy",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "business_strategy",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "produce a checkable artifact",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "reasoning",
+   "profile_sha256": "be076e1542eb4c6cb565e7dd2ebe674ea2bdced742d59dc9058348520f6fa673",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "engineer",
+   "skills": [],
+   "title": "Business Strategy Engineer",
+   "tools": [
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-business_strategy-reviewer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "business_strategy",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "business_strategy",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "independently falsify another agent's claim",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "reasoning",
+   "profile_sha256": "d5963e25720d3b7e21281f9854a6a29da7d1ea6a7dc4fa8ad03cab827fe4316f",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "reviewer",
+   "skills": [],
+   "title": "Business Strategy Reviewer",
+   "tools": [
+    "citation_check",
+    "memory_read",
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-legal_research-analyst",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "legal_research",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "legal_research",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "survey, summarize and state uncertainty",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "research",
+   "profile_sha256": "d88c2ee929c47461fc0c127e202dab3ebd63e4fb7bcf2089e7c82639f31fb40f",
+   "reliability": {},
+   "risk_ceiling": 4,
+   "risk_ceiling_name": "EXTERNAL_READ",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "analyst",
+   "skills": [],
+   "title": "Legal Research Analyst",
+   "tools": [
+    "citation_check",
+    "memory_read",
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-legal_research-engineer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "legal_research",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "legal_research",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "produce a checkable artifact",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "research",
+   "profile_sha256": "0a4098f535cb370781e5eb98bd1697c49bc93b0da8dcf7c316ae8ee7db0a3527",
+   "reliability": {},
+   "risk_ceiling": 4,
+   "risk_ceiling_name": "EXTERNAL_READ",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "engineer",
+   "skills": [],
+   "title": "Legal Research Engineer",
+   "tools": [
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-legal_research-reviewer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "legal_research",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "legal_research",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "independently falsify another agent's claim",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "research",
+   "profile_sha256": "7f79697c3dd9dbc0ba314c7080e9f34eef55faba42c910c0b4d5b8e33222d950",
+   "reliability": {},
+   "risk_ceiling": 4,
+   "risk_ceiling_name": "EXTERNAL_READ",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "reviewer",
+   "skills": [],
+   "title": "Legal Research Reviewer",
+   "tools": [
+    "citation_check",
+    "memory_read",
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-education-analyst",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "education",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "education",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "survey, summarize and state uncertainty",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "writing",
+   "profile_sha256": "0f22def2ce5141263f942dc1538fb0a1883b0a83edf1482c4bdb62f18f557981",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "analyst",
+   "skills": [],
+   "title": "Education Analyst",
+   "tools": [
+    "citation_check",
+    "memory_read",
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-education-engineer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "education",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "education",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "produce a checkable artifact",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "writing",
+   "profile_sha256": "bd04ef56ecd4a0b59582f455e07584ba1fd1f9a13c77d89f7ca184649ee261a0",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "engineer",
+   "skills": [],
+   "title": "Education Engineer",
+   "tools": [
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-education-reviewer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "education",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "education",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "independently falsify another agent's claim",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "writing",
+   "profile_sha256": "6a16e375574367e0deba6feb32100cd3abc89944ca912dcba6c03654f1de68f2",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "reviewer",
+   "skills": [],
+   "title": "Education Reviewer",
+   "tools": [
+    "citation_check",
+    "memory_read",
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-data_science-analyst",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "data_science",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "data_science",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "survey, summarize and state uncertainty",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "analysis",
+   "profile_sha256": "a2030467aedefa0bb36df9264d95ec06fa3fc372a1d2f29e0b85144ff9c3a7f9",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "analyst",
+   "skills": [],
+   "title": "Data Science Analyst",
+   "tools": [
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-data_science-engineer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "data_science",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "data_science",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "produce a checkable artifact",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "analysis",
+   "profile_sha256": "505e09e6dfbcd613cc0a4f19c0e526b9c2d16c441aa3c0d24a39f7eb37f4d441",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "engineer",
+   "skills": [],
+   "title": "Data Science Engineer",
+   "tools": [
+    "file_read",
+    "model_infer",
+    "sandbox_python"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-data_science-reviewer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "data_science",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "data_science",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "independently falsify another agent's claim",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "analysis",
+   "profile_sha256": "ef36ac05e904db6cdadaeaf563f8813b2073aa30e6f1c6818bed6cbd2eef8649",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "reviewer",
+   "skills": [],
+   "title": "Data Science Reviewer",
+   "tools": [
+    "model_infer",
+    "statistics"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-robotics-analyst",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "robotics",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "robotics",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "survey, summarize and state uncertainty",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "planning",
+   "profile_sha256": "c69b8723f7cae9c8828a71f683de5809cc06274c88055aafd88afc6b4452d7d2",
+   "reliability": {},
+   "risk_ceiling": 2,
+   "risk_ceiling_name": "LOCAL_COMPUTE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "analyst",
+   "skills": [],
+   "title": "Robotics Analyst",
+   "tools": [
+    "memory_read",
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-robotics-engineer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "robotics",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "robotics",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "produce a checkable artifact",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "planning",
+   "profile_sha256": "036b36ca3e5dd3637e6b8117fcf83c8e0ad8bf6d6ebd4bc61b2dbb153ab1d75e",
+   "reliability": {},
+   "risk_ceiling": 2,
+   "risk_ceiling_name": "LOCAL_COMPUTE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "engineer",
+   "skills": [],
+   "title": "Robotics Engineer",
+   "tools": [
+    "model_infer",
+    "sandbox_python"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-robotics-reviewer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "robotics",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "robotics",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "independently falsify another agent's claim",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "planning",
+   "profile_sha256": "3c1af545d165e7de57a2f920dd760c7fa4d286ea2a553af20f8b66a2d0a1bb7f",
+   "reliability": {},
+   "risk_ceiling": 2,
+   "risk_ceiling_name": "LOCAL_COMPUTE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "reviewer",
+   "skills": [],
+   "title": "Robotics Reviewer",
+   "tools": [
+    "memory_read",
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-physical_ai-analyst",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "physical_ai",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "physical_ai",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "survey, summarize and state uncertainty",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "planning",
+   "profile_sha256": "93a5325921f34336d67d26ebf0797f5906c50344b6208eb0e418e5927701a5d3",
+   "reliability": {},
+   "risk_ceiling": 2,
+   "risk_ceiling_name": "LOCAL_COMPUTE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "analyst",
+   "skills": [],
+   "title": "Physical AI Analyst",
+   "tools": [
+    "memory_read",
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-physical_ai-engineer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "physical_ai",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "physical_ai",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "produce a checkable artifact",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "planning",
+   "profile_sha256": "cd9abf771448528a323a09578feb49f81557a9de4016e1411b447e59fdc8de56",
+   "reliability": {},
+   "risk_ceiling": 2,
+   "risk_ceiling_name": "LOCAL_COMPUTE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "engineer",
+   "skills": [],
+   "title": "Physical AI Engineer",
+   "tools": [
+    "model_infer",
+    "sandbox_python"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-physical_ai-reviewer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "physical_ai",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "physical_ai",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "independently falsify another agent's claim",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "planning",
+   "profile_sha256": "2c2172b190a7fe611083e9305fc9ce4206eb5b8ad918f01e3c72818143898da6",
+   "reliability": {},
+   "risk_ceiling": 2,
+   "risk_ceiling_name": "LOCAL_COMPUTE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "reviewer",
+   "skills": [],
+   "title": "Physical AI Reviewer",
+   "tools": [
+    "memory_read",
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-infrastructure-analyst",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "infrastructure",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "infrastructure",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "survey, summarize and state uncertainty",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "reasoning",
+   "profile_sha256": "6bd0654a6e426feb10fa5defdf8d289951bd905bbb4f5783ccf082754a78c581",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "analyst",
+   "skills": [],
+   "title": "Infrastructure Engineering Analyst",
+   "tools": [
+    "memory_read",
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-infrastructure-engineer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "infrastructure",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "infrastructure",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "produce a checkable artifact",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "reasoning",
+   "profile_sha256": "d7c6cc876d806405c6677ce251ba1e16f4c2a36959913ab6f8ee9f8a1d16250c",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "engineer",
+   "skills": [],
+   "title": "Infrastructure Engineering Engineer",
+   "tools": [
+    "file_read",
+    "model_infer",
+    "sandbox_python"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-infrastructure-reviewer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "infrastructure",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "infrastructure",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "independently falsify another agent's claim",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "reasoning",
+   "profile_sha256": "b7a11b3e49a3345cec407a345ca43653ac45576002107807cd1151f5c606e9d2",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "reviewer",
+   "skills": [],
+   "title": "Infrastructure Engineering Reviewer",
+   "tools": [
+    "memory_read",
+    "model_infer",
+    "statistics"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-devops-analyst",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "devops",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "devops",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "survey, summarize and state uncertainty",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "coding",
+   "profile_sha256": "c7e374f9e38dcc4917f2a6cc499429ff1ffc7e7b5b788c7df82b2086ada3767b",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "analyst",
+   "skills": [],
+   "title": "DevOps Analyst",
+   "tools": [
+    "memory_read",
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-devops-engineer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "devops",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "devops",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "produce a checkable artifact",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "coding",
+   "profile_sha256": "b9666045d3604e5ce4ed79901b323057292e3f40988a1ebe3655898057fa8692",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "engineer",
+   "skills": [],
+   "title": "DevOps Engineer",
+   "tools": [
+    "file_read",
+    "model_infer",
+    "sandbox_python"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-devops-reviewer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "devops",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "devops",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "independently falsify another agent's claim",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "coding",
+   "profile_sha256": "0bccf0fbf9d9bdbedd1b158cd29eea4f6f63deaaa184500134394a64ba6a4757",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "reviewer",
+   "skills": [],
+   "title": "DevOps Reviewer",
+   "tools": [
+    "memory_read",
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-product_development-analyst",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "product_development",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "product_development",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "survey, summarize and state uncertainty",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "writing",
+   "profile_sha256": "3f2639c27d16703ea414bfc697e5f0fb309361f727913d20047c0275b7b8e1ad",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "analyst",
+   "skills": [],
+   "title": "Product Development Analyst",
+   "tools": [
+    "memory_read",
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-product_development-engineer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "product_development",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "product_development",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "produce a checkable artifact",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "writing",
+   "profile_sha256": "a724b84a2cc93272aeaa1a05000e49030639e049364baaab43e5c517f099547e",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "engineer",
+   "skills": [],
+   "title": "Product Development Engineer",
+   "tools": [
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-product_development-reviewer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "product_development",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "product_development",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "independently falsify another agent's claim",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "writing",
+   "profile_sha256": "3d68cf52df72790fea947b88a8a21a256a34a972795bc5e1b728b03e7bf305f4",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "reviewer",
+   "skills": [],
+   "title": "Product Development Reviewer",
+   "tools": [
+    "memory_read",
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-technical_writing-analyst",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "technical_writing",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "technical_writing",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "survey, summarize and state uncertainty",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "org",
+    "specialist"
+   ],
+   "preferred_capability": "writing",
+   "profile_sha256": "c3169cdb5648045f5d2d2ae7dc2437ad99c8ebdefc7d457cf3a42a6a428d069b",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "analyst",
+   "skills": [],
+   "title": "Technical Writing Analyst",
+   "tools": [
+    "citation_check",
+    "memory_read",
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-technical_writing-engineer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "technical_writing",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "technical_writing",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "produce a checkable artifact",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "org",
+    "specialist"
+   ],
+   "preferred_capability": "writing",
+   "profile_sha256": "3357748c8553470883337d2fc2b5d91f35be4b084b886460aec02f598c41a20f",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "engineer",
+   "skills": [],
+   "title": "Technical Writing Engineer",
+   "tools": [
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-technical_writing-reviewer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "technical_writing",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "technical_writing",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "independently falsify another agent's claim",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "writing",
+   "profile_sha256": "f3c4dd35ed57d3fea351c3a5e05de2bdb2b951bd184fc5d6c08389bf5b61b8a5",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "reviewer",
+   "skills": [],
+   "title": "Technical Writing Reviewer",
+   "tools": [
+    "citation_check",
+    "memory_read",
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-creative_design-analyst",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "creative_design",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "creative_design",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "survey, summarize and state uncertainty",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "writing",
+   "profile_sha256": "cef217564cc5b705f347189a489e2eddfcac40ceca9ede700ad6a8eb7b97b3f4",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "analyst",
+   "skills": [],
+   "title": "Creative Design Analyst",
+   "tools": [
+    "memory_read",
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-creative_design-engineer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "creative_design",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "creative_design",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "produce a checkable artifact",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "writing",
+   "profile_sha256": "7e7d2478958fc6811b27e9d935e1457a7f3f3a916cfc942d8a30c93b38a2ba15",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "engineer",
+   "skills": [],
+   "title": "Creative Design Engineer",
+   "tools": [
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-creative_design-reviewer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "creative_design",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "creative_design",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "independently falsify another agent's claim",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "writing",
+   "profile_sha256": "1ac79b5740b9de81dd1bfd709928f09c284c20a758fd8c2c82d8484ba677cc3f",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "reviewer",
+   "skills": [],
+   "title": "Creative Design Reviewer",
+   "tools": [
+    "memory_read",
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-supply_chain-analyst",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "supply_chain",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "supply_chain",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "survey, summarize and state uncertainty",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "analysis",
+   "profile_sha256": "780cd0d25b49b177a8ff3df5cc976b79437a3d4666f7f0544303035234bdc5e4",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "analyst",
+   "skills": [],
+   "title": "Supply Chain and Logistics Analyst",
+   "tools": [
+    "memory_read",
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-supply_chain-engineer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "supply_chain",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "supply_chain",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "produce a checkable artifact",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "analysis",
+   "profile_sha256": "1f9c5afec5e12d7f4c7995d0b2a91846b4b652ca8eacadac8285aa96991347e2",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "engineer",
+   "skills": [],
+   "title": "Supply Chain and Logistics Engineer",
+   "tools": [
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-supply_chain-reviewer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "supply_chain",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "supply_chain",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "independently falsify another agent's claim",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "analysis",
+   "profile_sha256": "aa98c97688a88dec5eb95b8d710e18b168111305003f505790aac7eae74a262c",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "reviewer",
+   "skills": [],
+   "title": "Supply Chain and Logistics Reviewer",
+   "tools": [
+    "memory_read",
+    "model_infer",
+    "statistics"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-environmental_science-analyst",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "environmental_science",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "environmental_science",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "survey, summarize and state uncertainty",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "research",
+   "profile_sha256": "833fcf6d0ecdc6a1396cf1336a3f2451dceee07a7104ed18ee79ac29047feae1",
+   "reliability": {},
+   "risk_ceiling": 4,
+   "risk_ceiling_name": "EXTERNAL_READ",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "analyst",
+   "skills": [],
+   "title": "Environmental Science Analyst",
+   "tools": [
+    "citation_check",
+    "memory_read",
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-environmental_science-engineer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "environmental_science",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "environmental_science",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "produce a checkable artifact",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "research",
+   "profile_sha256": "3e56701c4a8fcd77d31c0076492684a7bab74d1edefafcce8739846d088cee35",
+   "reliability": {},
+   "risk_ceiling": 4,
+   "risk_ceiling_name": "EXTERNAL_READ",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "engineer",
+   "skills": [],
+   "title": "Environmental Science Engineer",
+   "tools": [
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-environmental_science-reviewer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "environmental_science",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "environmental_science",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "independently falsify another agent's claim",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "research",
+   "profile_sha256": "b733edd11ca63d0b6f77a8e393483f873b4c1266750c40fb6302213d8176eb39",
+   "reliability": {},
+   "risk_ceiling": 4,
+   "risk_ceiling_name": "EXTERNAL_READ",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "reviewer",
+   "skills": [],
+   "title": "Environmental Science Reviewer",
+   "tools": [
+    "citation_check",
+    "memory_read",
+    "model_infer",
+    "statistics"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-energy_systems-analyst",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "energy_systems",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "energy_systems",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "survey, summarize and state uncertainty",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "analysis",
+   "profile_sha256": "baf363b43faded02cc0ee763e7135e5ae87133614bb321d06dbc6346f75ec013",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "analyst",
+   "skills": [],
+   "title": "Energy Systems Analyst",
+   "tools": [
+    "memory_read",
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-energy_systems-engineer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "energy_systems",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "energy_systems",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "produce a checkable artifact",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "analysis",
+   "profile_sha256": "e2839412acb0141dbfe444b15020258e4104b1e5537edde2c9f75d21cc5f97cf",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "engineer",
+   "skills": [],
+   "title": "Energy Systems Engineer",
+   "tools": [
+    "model_infer",
+    "sandbox_python"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-energy_systems-reviewer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "energy_systems",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "energy_systems",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "independently falsify another agent's claim",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "analysis",
+   "profile_sha256": "e3d3b7ae9ae674b6541deec9a6f3aae5e534e6d25b33eedfdec770e32e130335",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "reviewer",
+   "skills": [],
+   "title": "Energy Systems Reviewer",
+   "tools": [
+    "memory_read",
+    "model_infer",
+    "statistics"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-autonomous_operations-analyst",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "autonomous_operations",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "autonomous_operations",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "survey, summarize and state uncertainty",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist",
+    "team"
+   ],
+   "preferred_capability": "planning",
+   "profile_sha256": "3617680cf78a8c57e99e9b57b8bfb1b5b76d4d599f92f92cd2e54449218d2c9a",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "analyst",
+   "skills": [],
+   "title": "Autonomous Operations Analyst",
+   "tools": [
+    "memory_read",
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-autonomous_operations-engineer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "autonomous_operations",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "autonomous_operations",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "produce a checkable artifact",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist",
+    "team"
+   ],
+   "preferred_capability": "planning",
+   "profile_sha256": "787baf5a798cd5830f48c09fb2f4279cdbbaf9b8d8249e6016fe849f99f088b4",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "engineer",
+   "skills": [],
+   "title": "Autonomous Operations Engineer",
+   "tools": [
+    "model_infer",
+    "sandbox_python"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-autonomous_operations-reviewer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "autonomous_operations",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "autonomous_operations",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "independently falsify another agent's claim",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist",
+    "team"
+   ],
+   "preferred_capability": "planning",
+   "profile_sha256": "842b30d597f3761f82b47c2cf1795593f713c9e7a4be4ec3bd0ff48097256e2e",
+   "reliability": {},
+   "risk_ceiling": 3,
+   "risk_ceiling_name": "LOCAL_WRITE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "reviewer",
+   "skills": [],
+   "title": "Autonomous Operations Reviewer",
+   "tools": [
+    "memory_read",
+    "model_infer",
+    "statistics"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-market_intelligence-analyst",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "market_intelligence",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "market_intelligence",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "survey, summarize and state uncertainty",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "research",
+   "profile_sha256": "64ea71896d18d881ad7bcb042f5ce37f4b53b0bfa0b4db794a6e12c6153f6f97",
+   "reliability": {},
+   "risk_ceiling": 4,
+   "risk_ceiling_name": "EXTERNAL_READ",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "analyst",
+   "skills": [],
+   "title": "Market Intelligence Analyst",
+   "tools": [
+    "citation_check",
+    "memory_read",
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-market_intelligence-engineer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "market_intelligence",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "market_intelligence",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "produce a checkable artifact",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "research",
+   "profile_sha256": "2dfaba5861af5c19834df33031ba1b8c1340b5ce994ae5ccdd37768b68322caa",
+   "reliability": {},
+   "risk_ceiling": 4,
+   "risk_ceiling_name": "EXTERNAL_READ",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "engineer",
+   "skills": [],
+   "title": "Market Intelligence Engineer",
+   "tools": [
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-market_intelligence-reviewer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "market_intelligence",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "market_intelligence",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "independently falsify another agent's claim",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "research",
+   "profile_sha256": "48dd7f3a87238c5fa2567723ccdaaa7e641d5c383e86b0e0f3351890668da37f",
+   "reliability": {},
+   "risk_ceiling": 4,
+   "risk_ceiling_name": "EXTERNAL_READ",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "reviewer",
+   "skills": [],
+   "title": "Market Intelligence Reviewer",
+   "tools": [
+    "citation_check",
+    "memory_read",
+    "model_infer",
+    "statistics"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-statistical_analysis-analyst",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "statistical_analysis",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "statistical_analysis",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "survey, summarize and state uncertainty",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "analysis",
+   "profile_sha256": "10361a12825246a9be6ab4c67fac540850d8aad478a14a812ec30b9848bbc4da",
+   "reliability": {},
+   "risk_ceiling": 2,
+   "risk_ceiling_name": "LOCAL_COMPUTE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "analyst",
+   "skills": [],
+   "title": "Statistical Analysis Analyst",
+   "tools": [
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-statistical_analysis-engineer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "statistical_analysis",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "statistical_analysis",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "produce a checkable artifact",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "analysis",
+   "profile_sha256": "34dfd3eb6993defaca12b22df0d2e7bc4305db2895680d7948b15e2b10c46107",
+   "reliability": {},
+   "risk_ceiling": 2,
+   "risk_ceiling_name": "LOCAL_COMPUTE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "engineer",
+   "skills": [],
+   "title": "Statistical Analysis Engineer",
+   "tools": [
+    "model_infer",
+    "sandbox_python"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-statistical_analysis-reviewer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "statistical_analysis",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "statistical_analysis",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "independently falsify another agent's claim",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist"
+   ],
+   "preferred_capability": "analysis",
+   "profile_sha256": "3fc12eaf1d75c5e02b2efbb4ef2addcb1084b6520da15e2ea44ee18f1c31b5da",
+   "reliability": {},
+   "risk_ceiling": 2,
+   "risk_ceiling_name": "LOCAL_COMPUTE",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "reviewer",
+   "skills": [],
+   "title": "Statistical Analysis Reviewer",
+   "tools": [
+    "model_infer",
+    "statistics"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-research_synthesis-analyst",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "research_synthesis",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "research_synthesis",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "survey, summarize and state uncertainty",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "org",
+    "specialist",
+    "team"
+   ],
+   "preferred_capability": "research",
+   "profile_sha256": "ff5808c462b985d45a6e823ff52b93b3eeb7e4e1128821a399232a1083641c00",
+   "reliability": {},
+   "risk_ceiling": 4,
+   "risk_ceiling_name": "EXTERNAL_READ",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "analyst",
+   "skills": [],
+   "title": "Research Synthesis Analyst",
+   "tools": [
+    "citation_check",
+    "memory_read",
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-research_synthesis-engineer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "research_synthesis",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "research_synthesis",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "produce a checkable artifact",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "org",
+    "specialist",
+    "team"
+   ],
+   "preferred_capability": "research",
+   "profile_sha256": "cd04f658e8b50ede726830a8881c2fecc7e8abcc9e0ad69aa9b0d1c2d6d1001a",
+   "reliability": {},
+   "risk_ceiling": 4,
+   "risk_ceiling_name": "EXTERNAL_READ",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "engineer",
+   "skills": [],
+   "title": "Research Synthesis Engineer",
+   "tools": [
+    "model_infer"
+   ],
+   "version": 1
+  },
+  {
+   "agent_id": "sp-research_synthesis-reviewer",
+   "authority": [],
+   "budget_units": 400,
+   "competency": {
+    "discipline": "research_synthesis",
+    "evaluated_items": 0,
+    "level": "L0",
+    "measured": false,
+    "score": null
+   },
+   "discipline": "research_synthesis",
+   "evaluation_history": [],
+   "grants_authority": false,
+   "mandate": "independently falsify another agent's claim",
+   "memory_scopes": [
+    "individual",
+    "mission",
+    "specialist",
+    "team"
+   ],
+   "preferred_capability": "research",
+   "profile_sha256": "16611740b26d4ced5c70b10f2515364d68923cffc97d25fbb5e5ce782c4d041f",
+   "reliability": {},
+   "risk_ceiling": 4,
+   "risk_ceiling_name": "EXTERNAL_READ",
+   "schema": "cain2027.e81.specialist_profile.v1",
+   "shape": "reviewer",
+   "skills": [],
+   "title": "Research Synthesis Reviewer",
+   "tools": [
+    "citation_check",
+    "memory_read",
+    "model_infer",
+    "statistics"
+   ],
+   "version": 1
+  }
+ ],
+ "registry": {
+  "disciplines": 30,
+  "domains": 8,
+  "profiles": 90,
+  "profiles_measured": 0,
+  "profiles_unmeasured": 90
+ },
+ "schema": "cain2027.e81.workforce.v1",
+ "specialist_profiles": 90
+}

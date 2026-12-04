@@ -1,0 +1,56 @@
+{
+ "schema": "cain.e98.acceptance_matrix.v1",
+ "generated": "2026-11-18",
+ "gates": [
+  {
+   "gate": "OpaqueWorld-v2",
+   "status": "PASS",
+   "evidence": "3 hidden gain families; sealed seeds."
+  },
+  {
+   "gate": "Learned neural model",
+   "status": "PASS",
+   "evidence": "MAE 0.017954, ECE 0.022124."
+  },
+  {
+   "gate": "Closed-loop gain over random",
+   "status": "PASS",
+   "evidence": "35/50 vs 4/50."
+  },
+  {
+   "gate": "Model-based beats greedy",
+   "status": "PARTIAL",
+   "evidence": "0.7 vs 0.7."
+  },
+  {
+   "gate": "Skill synthesis",
+   "status": "FAIL",
+   "evidence": "7/24."
+  },
+  {
+   "gate": "Natural failure localization",
+   "status": "FAIL",
+   "evidence": "F1 0.0."
+  },
+  {
+   "gate": "Real OS workers",
+   "status": "PASS",
+   "evidence": "10 workers, 0 duplicates."
+  },
+  {
+   "gate": "Governance / kill switch",
+   "status": "PASS",
+   "evidence": "effects 0, attempts 1."
+  },
+  {
+   "gate": "Offline verifier",
+   "status": "PASS",
+   "evidence": "verify_e98_offline.py."
+  },
+  {
+   "gate": "Independent external review",
+   "status": "BLOCKED",
+   "evidence": "no external reviewer."
+  }
+ ]
+}

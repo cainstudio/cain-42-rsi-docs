@@ -1,0 +1,37 @@
+{
+ "schema": "cain.e126.baseline_manifest.v1",
+ "at": "2026-11-21T14:22:34Z",
+ "entity": "FIRME AI CORPORATION",
+ "system": "CAIN-42",
+ "evolution": "E126",
+ "baseline": "E125 final commit 4df98c0ea",
+ "preregistration_commit": "be3494d96",
+ "preregistration_frozen_at": "2026-11-21T14:02:58.777495Z",
+ "confirmatory_env_seed": 128,
+ "confirmatory_env_commitment": "7b568c647b9f6ac7d42f7f31371dfab037eecaa4cf82d4380fd7eb6f3466df45",
+ "environment": {
+  "python": "3.14.4",
+  "torch": "2.14.1+cpu",
+  "transformers": "5.18.0",
+  "cryptography": "50.0.2",
+  "gpu": "none",
+  "paid_model_spend_usd": 0.0
+ },
+ "files": {
+  "cain/cain2027/e126/envs.py": "076dba8d62baaa8bc349f0a3ebbf99ac22662b0058be76af7c42d61232e1301f",
+  "cain/cain2027/e126/env_engine.py": "e1782966623b1bee34fd9938a60cef27e33af114450212a6e4086cfb911a19b2",
+  "cain/cain2027/e126/continual.py": "3d5a4c6562a0a75ebc360dc6ab2dae0ee3c3e657c4dde1859928bb700da5f214",
+  "cain/cain2027/e126/causal.py": "6ed7edc733f6aac7558e091c1bb23ffb339eefd038d5d214c5e0fe993a1e2297",
+  "cain/cain2027/e126/transfer.py": "95a880522319f59f1a7baf89e177c8796a87882072352b7397e2d8c3455e11e7",
+  "cain/cain2027/e126/collective.py": "e225f8ef3525fd8e197b771740762bb0a2f87ed323e005a40ac0c56e8198a2cb",
+  "cain/cain2027/e126/discovery.py": "461459f2a6bbe7d09ec58d4d09ecc600e84bf132118dbec35a472cc802ce8d8c",
+  "cain/cain2027/e126/self_improvement.py": "07c9db6cf6b854b10b1e223839a173a9f68f2b54bb15fc41c54e6181be50bad0",
+  "config/e126_preregistration.json": "28e1eb4ef107b612b5768e10a2045e68430c5340084301a5767564549d55121a"
+ },
+ "preserved": [
+  "artifacts/e125/** unchanged",
+  "artifacts/e126/env_pilot",
+  "artifacts/e126/env_seed127_invalidated"
+ ],
+ "note": "Constructed tasks; same team; external review BLOCKED."
+}

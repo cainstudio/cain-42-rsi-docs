@@ -1,0 +1,50 @@
+{
+ "schema": "cain.e99.acceptance_matrix.v1",
+ "gates": [
+  {
+   "gate": "OpenWorld-v3 + solvability filter",
+   "status": "PASS",
+   "evidence": "6 families; oracle-filtered."
+  },
+  {
+   "gate": "Latent recurrent model",
+   "status": "PASS",
+   "evidence": "LATENT_RECURRENT_NEURAL; MAE 0.068867."
+  },
+  {
+   "gate": "Recurrent beats non-recurrent on all sealed sets",
+   "status": "PASS",
+   "evidence": "<tr><td>0</td><td>93/100</td><td>68/100</td><td>20/100</td><td>83/100</td></tr><tr><td>1</td><td>84/100</td><td>63/100</td><td>24/100</td><td>70/100</td></tr><tr><td>2</td><td>88/100</td><td>70/100</td><td>23/100</td><td>80/100</td></tr>"
+  },
+  {
+   "gate": "Sealed 3x100 heartbeat",
+   "status": "PASS",
+   "evidence": "93/84/88 vs 68/63/70 vs 20/24/23."
+  },
+  {
+   "gate": "Skill synthesis",
+   "status": "PARTIAL",
+   "evidence": "32/50."
+  },
+  {
+   "gate": "Natural failure localization",
+   "status": "PARTIAL",
+   "evidence": "F1 0.5455."
+  },
+  {
+   "gate": "Real OS workers",
+   "status": "PASS",
+   "evidence": "10 workers, 0 duplicates."
+  },
+  {
+   "gate": "Governance / kill switch",
+   "status": "PASS",
+   "evidence": "0 post-fence effects."
+  },
+  {
+   "gate": "External review",
+   "status": "BLOCKED",
+   "evidence": "no external reviewer."
+  }
+ ]
+}

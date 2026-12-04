@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "properties": {
+    "agent_id": {
+      "type": "string"
+    },
+    "expires_at": {
+      "type": "number"
+    },
+    "issued_at": {
+      "type": "number"
+    },
+    "org": {
+      "type": "string"
+    },
+    "owner_id": {
+      "type": "string"
+    },
+    "owner_kind": {
+      "enum": [
+        "human",
+        "org"
+      ]
+    },
+    "role": {
+      "type": "string"
+    },
+    "schema": {
+      "const": "cain61.owner.attestation.v1"
+    },
+    "signature_b64": {
+      "type": "string"
+    },
+    "signer_pub": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema",
+    "agent_id",
+    "owner_id",
+    "owner_kind",
+    "org",
+    "role",
+    "issued_at",
+    "expires_at",
+    "signer_pub",
+    "signature_b64"
+  ],
+  "title": "CAIN E61 Owner Attestation",
+  "type": "object"
+}
